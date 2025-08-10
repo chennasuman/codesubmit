@@ -1,0 +1,763 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.waracle.runners.TestRunner" time="206.275" tests="19" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="23"/>
+    <property name="webdriver.chrome.driver" value="/Users/kthacker/.cache/selenium/chromedriver/mac-arm64/138.0.7204.183/chromedriver"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/kthacker/Desktop/sumar-codesubmit/qa-hiring-ouednm/target/test-classes:/Users/kthacker/Desktop/sumar-codesubmit/qa-hiring-ouednm/target/classes:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-java/4.15.0/selenium-java-4.15.0.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-api/4.15.0/selenium-api-4.15.0.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.15.0/selenium-chrome-driver-4.15.0.jar:/Users/kthacker/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.15.0/selenium-chromium-driver-4.15.0.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-json/4.15.0/selenium-json-4.15.0.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.15.0/selenium-manager-4.15.0.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v117/4.15.0/selenium-devtools-v117-4.15.0.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v118/4.15.0/selenium-devtools-v118-4.15.0.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v119/4.15.0/selenium-devtools-v119-4.15.0.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v85/4.15.0/selenium-devtools-v85-4.15.0.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.15.0/selenium-edge-driver-4.15.0.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.15.0/selenium-firefox-driver-4.15.0.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-http/4.15.0/selenium-http-4.15.0.jar:/Users/kthacker/.m2/repository/dev/failsafe/failsafe/3.3.2/failsafe-3.3.2.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.15.0/selenium-ie-driver-4.15.0.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.15.0/selenium-remote-driver-4.15.0.jar:/Users/kthacker/.m2/repository/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar:/Users/kthacker/.m2/repository/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar:/Users/kthacker/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/kthacker/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar:/Users/kthacker/.m2/repository/org/checkerframework/checker-qual/3.33.0/checker-qual-3.33.0.jar:/Users/kthacker/.m2/repository/com/google/errorprone/error_prone_annotations/2.18.0/error_prone_annotations-2.18.0.jar:/Users/kthacker/.m2/repository/com/google/j2objc/j2objc-annotations/2.8/j2objc-annotations-2.8.jar:/Users/kthacker/.m2/repository/io/opentelemetry/opentelemetry-api/1.28.0/opentelemetry-api-1.28.0.jar:/Users/kthacker/.m2/repository/io/opentelemetry/opentelemetry-context/1.28.0/opentelemetry-context-1.28.0.jar:/Users/kthacker/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.28.0/opentelemetry-exporter-logging-1.28.0.jar:/Users/kthacker/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.28.0/opentelemetry-sdk-metrics-1.28.0.jar:/Users/kthacker/.m2/repository/io/opentelemetry/opentelemetry-extension-incubator/1.28.0-alpha/opentelemetry-extension-incubator-1.28.0-alpha.jar:/Users/kthacker/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.28.0/opentelemetry-sdk-logs-1.28.0.jar:/Users/kthacker/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.28.0/opentelemetry-sdk-common-1.28.0.jar:/Users/kthacker/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.28.0/opentelemetry-sdk-extension-autoconfigure-spi-1.28.0.jar:/Users/kthacker/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.28.0/opentelemetry-sdk-extension-autoconfigure-1.28.0.jar:/Users/kthacker/.m2/repository/io/opentelemetry/opentelemetry-api-events/1.28.0-alpha/opentelemetry-api-events-1.28.0-alpha.jar:/Users/kthacker/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.28.0/opentelemetry-sdk-trace-1.28.0.jar:/Users/kthacker/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.28.0/opentelemetry-sdk-1.28.0.jar:/Users/kthacker/.m2/repository/io/opentelemetry/opentelemetry-semconv/1.28.0-alpha/opentelemetry-semconv-1.28.0-alpha.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-os/4.15.0/selenium-os-4.15.0.jar:/Users/kthacker/.m2/repository/org/apache/commons/commons-exec/1.3/commons-exec-1.3.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.15.0/selenium-safari-driver-4.15.0.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-support/4.15.0/selenium-support-4.15.0.jar:/Users/kthacker/.m2/repository/io/github/bonigarcia/webdrivermanager/5.5.3/webdrivermanager-5.5.3.jar:/Users/kthacker/.m2/repository/org/slf4j/slf4j-api/2.0.7/slf4j-api-2.0.7.jar:/Users/kthacker/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/Users/kthacker/.m2/repository/com/github/docker-java/docker-java/3.3.3/docker-java-3.3.3.jar:/Users/kthacker/.m2/repository/com/github/docker-java/docker-java-core/3.3.3/docker-java-core-3.3.3.jar:/Users/kthacker/.m2/repository/com/github/docker-java/docker-java-api/3.3.3/docker-java-api-3.3.3.jar:/Users/kthacker/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.10.3/jackson-annotations-2.10.3.jar:/Users/kthacker/.m2/repository/commons-io/commons-io/2.6/commons-io-2.6.jar:/Users/kthacker/.m2/repository/org/apache/commons/commons-compress/1.21/commons-compress-1.21.jar:/Users/kthacker/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.10.3/jackson-databind-2.10.3.jar:/Users/kthacker/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.10.3/jackson-core-2.10.3.jar:/Users/kthacker/.m2/repository/org/bouncycastle/bcpkix-jdk18on/1.75/bcpkix-jdk18on-1.75.jar:/Users/kthacker/.m2/repository/org/bouncycastle/bcprov-jdk18on/1.75/bcprov-jdk18on-1.75.jar:/Users/kthacker/.m2/repository/org/bouncycastle/bcutil-jdk18on/1.75/bcutil-jdk18on-1.75.jar:/Users/kthacker/.m2/repository/org/slf4j/jcl-over-slf4j/1.7.30/jcl-over-slf4j-1.7.30.jar:/Users/kthacker/.m2/repository/com/github/docker-java/docker-java-transport-httpclient5/3.3.3/docker-java-transport-httpclient5-3.3.3.jar:/Users/kthacker/.m2/repository/com/github/docker-java/docker-java-transport/3.3.3/docker-java-transport-3.3.3.jar:/Users/kthacker/.m2/repository/net/java/dev/jna/jna/5.12.1/jna-5.12.1.jar:/Users/kthacker/.m2/repository/org/brotli/dec/0.1.2/dec-0.1.2.jar:/Users/kthacker/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.2.1/httpclient5-5.2.1.jar:/Users/kthacker/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.2/httpcore5-5.2.jar:/Users/kthacker/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.2/httpcore5-h2-5.2.jar:/Users/kthacker/.m2/repository/io/cucumber/cucumber-java/7.14.0/cucumber-java-7.14.0.jar:/Users/kthacker/.m2/repository/io/cucumber/cucumber-core/7.14.0/cucumber-core-7.14.0.jar:/Users/kthacker/.m2/repository/io/cucumber/cucumber-gherkin/7.14.0/cucumber-gherkin-7.14.0.jar:/Users/kthacker/.m2/repository/io/cucumber/cucumber-gherkin-messages/7.14.0/cucumber-gherkin-messages-7.14.0.jar:/Users/kthacker/.m2/repository/io/cucumber/gherkin/26.2.0/gherkin-26.2.0.jar:/Users/kthacker/.m2/repository/io/cucumber/messages/22.0.0/messages-22.0.0.jar:/Users/kthacker/.m2/repository/io/cucumber/tag-expressions/5.0.6/tag-expressions-5.0.6.jar:/Users/kthacker/.m2/repository/io/cucumber/cucumber-expressions/16.1.2/cucumber-expressions-16.1.2.jar:/Users/kthacker/.m2/repository/io/cucumber/datatable/7.14.0/datatable-7.14.0.jar:/Users/kthacker/.m2/repository/io/cucumber/cucumber-plugin/7.14.0/cucumber-plugin-7.14.0.jar:/Users/kthacker/.m2/repository/io/cucumber/docstring/7.14.0/docstring-7.14.0.jar:/Users/kthacker/.m2/repository/io/cucumber/html-formatter/20.4.0/html-formatter-20.4.0.jar:/Users/kthacker/.m2/repository/io/cucumber/junit-xml-formatter/0.2.0/junit-xml-formatter-0.2.0.jar:/Users/kthacker/.m2/repository/io/cucumber/ci-environment/9.2.0/ci-environment-9.2.0.jar:/Users/kthacker/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/kthacker/.m2/repository/io/cucumber/cucumber-junit-platform-engine/7.14.0/cucumber-junit-platform-engine-7.14.0.jar:/Users/kthacker/.m2/repository/org/junit/platform/junit-platform-engine/1.10.0/junit-platform-engine-1.10.0.jar:/Users/kthacker/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/Users/kthacker/.m2/repository/org/junit/platform/junit-platform-commons/1.10.0/junit-platform-commons-1.10.0.jar:/Users/kthacker/.m2/repository/io/cucumber/cucumber-picocontainer/7.14.0/cucumber-picocontainer-7.14.0.jar:/Users/kthacker/.m2/repository/org/picocontainer/picocontainer/2.15/picocontainer-2.15.jar:/Users/kthacker/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.0/junit-jupiter-5.10.0.jar:/Users/kthacker/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.0/junit-jupiter-api-5.10.0.jar:/Users/kthacker/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.0/junit-jupiter-params-5.10.0.jar:/Users/kthacker/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.0/junit-jupiter-engine-5.10.0.jar:/Users/kthacker/.m2/repository/org/junit/platform/junit-platform-suite/1.10.0/junit-platform-suite-1.10.0.jar:/Users/kthacker/.m2/repository/org/junit/platform/junit-platform-suite-api/1.10.0/junit-platform-suite-api-1.10.0.jar:/Users/kthacker/.m2/repository/org/junit/platform/junit-platform-suite-engine/1.10.0/junit-platform-suite-engine-1.10.0.jar:/Users/kthacker/.m2/repository/org/junit/platform/junit-platform-suite-commons/1.10.0/junit-platform-suite-commons-1.10.0.jar:/Users/kthacker/.m2/repository/org/junit/platform/junit-platform-launcher/1.10.0/junit-platform-launcher-1.10.0.jar:/Users/kthacker/.m2/repository/ch/qos/logback/logback-classic/1.4.11/logback-classic-1.4.11.jar:/Users/kthacker/.m2/repository/ch/qos/logback/logback-core/1.4.11/logback-core-1.4.11.jar:/Users/kthacker/.m2/repository/org/assertj/assertj-core/3.24.2/assertj-core-3.24.2.jar:/Users/kthacker/.m2/repository/net/bytebuddy/byte-buddy/1.12.21/byte-buddy-1.12.21.jar:/Users/kthacker/.m2/repository/org/apache/commons/commons-lang3/3.13.0/commons-lang3-3.13.0.jar:"/>
+    <property name="java.vm.vendor" value="Homebrew"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="user.timezone" value="Europe/London"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="23"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="GB"/>
+    <property name="sun.boot.library.path" value="/opt/homebrew/Cellar/openjdk/23.0.2/libexec/openjdk.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/kthacker/Desktop/sumar-codesubmit/qa-hiring-ouednm/target/surefire/surefirebooter-20250810172941090_3.jar /Users/kthacker/Desktop/sumar-codesubmit/qa-hiring-ouednm/target/surefire 2025-08-10T17-29-41_058-jvmRun1 surefire-20250810172941090_1tmp surefire_0-20250810172941090_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/kthacker/Desktop/sumar-codesubmit/qa-hiring-ouednm/target/test-classes:/Users/kthacker/Desktop/sumar-codesubmit/qa-hiring-ouednm/target/classes:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-java/4.15.0/selenium-java-4.15.0.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-api/4.15.0/selenium-api-4.15.0.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.15.0/selenium-chrome-driver-4.15.0.jar:/Users/kthacker/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.15.0/selenium-chromium-driver-4.15.0.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-json/4.15.0/selenium-json-4.15.0.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.15.0/selenium-manager-4.15.0.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v117/4.15.0/selenium-devtools-v117-4.15.0.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v118/4.15.0/selenium-devtools-v118-4.15.0.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v119/4.15.0/selenium-devtools-v119-4.15.0.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v85/4.15.0/selenium-devtools-v85-4.15.0.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.15.0/selenium-edge-driver-4.15.0.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.15.0/selenium-firefox-driver-4.15.0.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-http/4.15.0/selenium-http-4.15.0.jar:/Users/kthacker/.m2/repository/dev/failsafe/failsafe/3.3.2/failsafe-3.3.2.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.15.0/selenium-ie-driver-4.15.0.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.15.0/selenium-remote-driver-4.15.0.jar:/Users/kthacker/.m2/repository/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar:/Users/kthacker/.m2/repository/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar:/Users/kthacker/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/kthacker/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar:/Users/kthacker/.m2/repository/org/checkerframework/checker-qual/3.33.0/checker-qual-3.33.0.jar:/Users/kthacker/.m2/repository/com/google/errorprone/error_prone_annotations/2.18.0/error_prone_annotations-2.18.0.jar:/Users/kthacker/.m2/repository/com/google/j2objc/j2objc-annotations/2.8/j2objc-annotations-2.8.jar:/Users/kthacker/.m2/repository/io/opentelemetry/opentelemetry-api/1.28.0/opentelemetry-api-1.28.0.jar:/Users/kthacker/.m2/repository/io/opentelemetry/opentelemetry-context/1.28.0/opentelemetry-context-1.28.0.jar:/Users/kthacker/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.28.0/opentelemetry-exporter-logging-1.28.0.jar:/Users/kthacker/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.28.0/opentelemetry-sdk-metrics-1.28.0.jar:/Users/kthacker/.m2/repository/io/opentelemetry/opentelemetry-extension-incubator/1.28.0-alpha/opentelemetry-extension-incubator-1.28.0-alpha.jar:/Users/kthacker/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.28.0/opentelemetry-sdk-logs-1.28.0.jar:/Users/kthacker/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.28.0/opentelemetry-sdk-common-1.28.0.jar:/Users/kthacker/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.28.0/opentelemetry-sdk-extension-autoconfigure-spi-1.28.0.jar:/Users/kthacker/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.28.0/opentelemetry-sdk-extension-autoconfigure-1.28.0.jar:/Users/kthacker/.m2/repository/io/opentelemetry/opentelemetry-api-events/1.28.0-alpha/opentelemetry-api-events-1.28.0-alpha.jar:/Users/kthacker/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.28.0/opentelemetry-sdk-trace-1.28.0.jar:/Users/kthacker/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.28.0/opentelemetry-sdk-1.28.0.jar:/Users/kthacker/.m2/repository/io/opentelemetry/opentelemetry-semconv/1.28.0-alpha/opentelemetry-semconv-1.28.0-alpha.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-os/4.15.0/selenium-os-4.15.0.jar:/Users/kthacker/.m2/repository/org/apache/commons/commons-exec/1.3/commons-exec-1.3.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.15.0/selenium-safari-driver-4.15.0.jar:/Users/kthacker/.m2/repository/org/seleniumhq/selenium/selenium-support/4.15.0/selenium-support-4.15.0.jar:/Users/kthacker/.m2/repository/io/github/bonigarcia/webdrivermanager/5.5.3/webdrivermanager-5.5.3.jar:/Users/kthacker/.m2/repository/org/slf4j/slf4j-api/2.0.7/slf4j-api-2.0.7.jar:/Users/kthacker/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/Users/kthacker/.m2/repository/com/github/docker-java/docker-java/3.3.3/docker-java-3.3.3.jar:/Users/kthacker/.m2/repository/com/github/docker-java/docker-java-core/3.3.3/docker-java-core-3.3.3.jar:/Users/kthacker/.m2/repository/com/github/docker-java/docker-java-api/3.3.3/docker-java-api-3.3.3.jar:/Users/kthacker/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.10.3/jackson-annotations-2.10.3.jar:/Users/kthacker/.m2/repository/commons-io/commons-io/2.6/commons-io-2.6.jar:/Users/kthacker/.m2/repository/org/apache/commons/commons-compress/1.21/commons-compress-1.21.jar:/Users/kthacker/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.10.3/jackson-databind-2.10.3.jar:/Users/kthacker/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.10.3/jackson-core-2.10.3.jar:/Users/kthacker/.m2/repository/org/bouncycastle/bcpkix-jdk18on/1.75/bcpkix-jdk18on-1.75.jar:/Users/kthacker/.m2/repository/org/bouncycastle/bcprov-jdk18on/1.75/bcprov-jdk18on-1.75.jar:/Users/kthacker/.m2/repository/org/bouncycastle/bcutil-jdk18on/1.75/bcutil-jdk18on-1.75.jar:/Users/kthacker/.m2/repository/org/slf4j/jcl-over-slf4j/1.7.30/jcl-over-slf4j-1.7.30.jar:/Users/kthacker/.m2/repository/com/github/docker-java/docker-java-transport-httpclient5/3.3.3/docker-java-transport-httpclient5-3.3.3.jar:/Users/kthacker/.m2/repository/com/github/docker-java/docker-java-transport/3.3.3/docker-java-transport-3.3.3.jar:/Users/kthacker/.m2/repository/net/java/dev/jna/jna/5.12.1/jna-5.12.1.jar:/Users/kthacker/.m2/repository/org/brotli/dec/0.1.2/dec-0.1.2.jar:/Users/kthacker/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.2.1/httpclient5-5.2.1.jar:/Users/kthacker/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.2/httpcore5-5.2.jar:/Users/kthacker/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.2/httpcore5-h2-5.2.jar:/Users/kthacker/.m2/repository/io/cucumber/cucumber-java/7.14.0/cucumber-java-7.14.0.jar:/Users/kthacker/.m2/repository/io/cucumber/cucumber-core/7.14.0/cucumber-core-7.14.0.jar:/Users/kthacker/.m2/repository/io/cucumber/cucumber-gherkin/7.14.0/cucumber-gherkin-7.14.0.jar:/Users/kthacker/.m2/repository/io/cucumber/cucumber-gherkin-messages/7.14.0/cucumber-gherkin-messages-7.14.0.jar:/Users/kthacker/.m2/repository/io/cucumber/gherkin/26.2.0/gherkin-26.2.0.jar:/Users/kthacker/.m2/repository/io/cucumber/messages/22.0.0/messages-22.0.0.jar:/Users/kthacker/.m2/repository/io/cucumber/tag-expressions/5.0.6/tag-expressions-5.0.6.jar:/Users/kthacker/.m2/repository/io/cucumber/cucumber-expressions/16.1.2/cucumber-expressions-16.1.2.jar:/Users/kthacker/.m2/repository/io/cucumber/datatable/7.14.0/datatable-7.14.0.jar:/Users/kthacker/.m2/repository/io/cucumber/cucumber-plugin/7.14.0/cucumber-plugin-7.14.0.jar:/Users/kthacker/.m2/repository/io/cucumber/docstring/7.14.0/docstring-7.14.0.jar:/Users/kthacker/.m2/repository/io/cucumber/html-formatter/20.4.0/html-formatter-20.4.0.jar:/Users/kthacker/.m2/repository/io/cucumber/junit-xml-formatter/0.2.0/junit-xml-formatter-0.2.0.jar:/Users/kthacker/.m2/repository/io/cucumber/ci-environment/9.2.0/ci-environment-9.2.0.jar:/Users/kthacker/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/kthacker/.m2/repository/io/cucumber/cucumber-junit-platform-engine/7.14.0/cucumber-junit-platform-engine-7.14.0.jar:/Users/kthacker/.m2/repository/org/junit/platform/junit-platform-engine/1.10.0/junit-platform-engine-1.10.0.jar:/Users/kthacker/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/Users/kthacker/.m2/repository/org/junit/platform/junit-platform-commons/1.10.0/junit-platform-commons-1.10.0.jar:/Users/kthacker/.m2/repository/io/cucumber/cucumber-picocontainer/7.14.0/cucumber-picocontainer-7.14.0.jar:/Users/kthacker/.m2/repository/org/picocontainer/picocontainer/2.15/picocontainer-2.15.jar:/Users/kthacker/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.0/junit-jupiter-5.10.0.jar:/Users/kthacker/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.0/junit-jupiter-api-5.10.0.jar:/Users/kthacker/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.0/junit-jupiter-params-5.10.0.jar:/Users/kthacker/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.0/junit-jupiter-engine-5.10.0.jar:/Users/kthacker/.m2/repository/org/junit/platform/junit-platform-suite/1.10.0/junit-platform-suite-1.10.0.jar:/Users/kthacker/.m2/repository/org/junit/platform/junit-platform-suite-api/1.10.0/junit-platform-suite-api-1.10.0.jar:/Users/kthacker/.m2/repository/org/junit/platform/junit-platform-suite-engine/1.10.0/junit-platform-suite-engine-1.10.0.jar:/Users/kthacker/.m2/repository/org/junit/platform/junit-platform-suite-commons/1.10.0/junit-platform-suite-commons-1.10.0.jar:/Users/kthacker/.m2/repository/org/junit/platform/junit-platform-launcher/1.10.0/junit-platform-launcher-1.10.0.jar:/Users/kthacker/.m2/repository/ch/qos/logback/logback-classic/1.4.11/logback-classic-1.4.11.jar:/Users/kthacker/.m2/repository/ch/qos/logback/logback-core/1.4.11/logback-core-1.4.11.jar:/Users/kthacker/.m2/repository/org/assertj/assertj-core/3.24.2/assertj-core-3.24.2.jar:/Users/kthacker/.m2/repository/net/bytebuddy/byte-buddy/1.12.21/byte-buddy-1.12.21.jar:/Users/kthacker/.m2/repository/org/apache/commons/commons-lang3/3.13.0/commons-lang3-3.13.0.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/kthacker"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="threadCount" value="4"/>
+    <property name="java.version.date" value="2025-01-21"/>
+    <property name="java.home" value="/opt/homebrew/Cellar/openjdk/23.0.2/libexec/openjdk.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/kthacker/Desktop/sumar-codesubmit/qa-hiring-ouednm"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="apple.awt.application.name" value="ForkedBooter"/>
+    <property name="surefire.real.class.path" value="/Users/kthacker/Desktop/sumar-codesubmit/qa-hiring-ouednm/target/surefire/surefirebooter-20250810172941090_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="23.0.2"/>
+    <property name="user.name" value="kthacker"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="15.5"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="parallel" value="true"/>
+    <property name="browser" value="chrome"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Homebrew"/>
+    <property name="localRepository" value="/Users/kthacker/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="java.io.tmpdir" value="/var/folders/34/sytcwx95213gzgfstxlqd77c0000gn/T/"/>
+    <property name="java.version" value="23.0.2"/>
+    <property name="user.dir" value="/Users/kthacker/Desktop/sumar-codesubmit/qa-hiring-ouednm"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/kthacker/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Homebrew"/>
+    <property name="java.vm.version" value="23.0.2"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.class.version" value="67.0"/>
+  </properties>
+  <testcase name="User Authentication - Successful login with standard user" classname="User Authentication" time="7.076">
+    <system-out><![CDATA[
+Scenario: Successful login with standard user                            &amp#27;[90m# src/test/resources/features/authentication.feature:9&amp#27;[0m
+17:29:42.778 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+17:29:42.781 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+17:29:48.290 [main] INFO  c.w.s.AuthenticationSteps - Navigated to login page
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the login page&amp#27;[0m                                           &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_am_on_the_login_page()&amp#27;[0m
+17:29:48.389 [main] INFO  com.waracle.pages.LoginPage - Entered username: standard_user
+17:29:48.428 [main] INFO  com.waracle.pages.LoginPage - Entered password
+17:29:48.474 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+17:29:48.477 [main] INFO  com.waracle.pages.LoginPage - Login successful for user: standard_user
+17:29:48.480 [main] INFO  c.w.s.AuthenticationSteps - Attempted login with username: standard_user
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI login with username &amp#27;[0m&amp#27;[32m&amp#27;[1m"standard_user"&amp#27;[0m&amp#27;[32m and password &amp#27;[0m&amp#27;[32m&amp#27;[1m"secret_sauce"&amp#27;[0m &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_login_with_username_and_password(java.lang.String,java.lang.String)&amp#27;[0m
+17:29:48.504 [main] INFO  c.w.s.AuthenticationSteps - Successfully redirected to products page
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mI should be redirected to the products page&amp#27;[0m                       &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_should_be_redirected_to_the_products_page()&amp#27;[0m
+17:29:48.509 [main] INFO  c.w.s.AuthenticationSteps - Verified products page title contains: Swag Labs
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI should see the products page title &amp#27;[0m&amp#27;[32m&amp#27;[1m"Products"&amp#27;[0m                    &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_should_see_the_products_page_title(java.lang.String)&amp#27;[0m
+17:29:48.509 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Successful login with standard user
+17:29:48.595 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+17:29:48.596 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+]]></system-out>
+    <system-err><![CDATA[Aug 10, 2025 5:29:41 PM io.cucumber.junit.platform.engine.DiscoverySelectorResolver warnWhenCucumberFeaturesPropertyIsUsed
+WARNING: Discovering tests using the cucumber.features property. Other discovery selectors are ignored!
+Please request/upvote/sponsor/ect better support for JUnit 5 discovery selectors.
+See: https://github.com/cucumber/cucumber-jvm/pull/2498
+Aug 10, 2025 5:29:42 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 138
+Aug 10, 2025 5:29:42 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 138.0.7204.185. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="User Authentication - Login failure with locked out user" classname="User Authentication" time="6.429">
+    <system-out><![CDATA[
+Scenario: Login failure with locked out user                                  &amp#27;[90m# src/test/resources/features/authentication.feature:14&amp#27;[0m
+17:29:49.202 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+17:29:49.202 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+17:29:54.732 [main] INFO  c.w.s.AuthenticationSteps - Navigated to login page
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the login page&amp#27;[0m                                                &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_am_on_the_login_page()&amp#27;[0m
+17:29:54.817 [main] INFO  com.waracle.pages.LoginPage - Entered username: locked_out_user
+17:29:54.858 [main] INFO  com.waracle.pages.LoginPage - Entered password
+17:29:54.898 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+17:29:54.899 [main] WARN  com.waracle.pages.LoginPage - Login failed for user: locked_out_user
+17:29:54.900 [main] INFO  c.w.s.AuthenticationSteps - Attempted login with username: locked_out_user
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI login with username &amp#27;[0m&amp#27;[32m&amp#27;[1m"locked_out_user"&amp#27;[0m&amp#27;[32m and password &amp#27;[0m&amp#27;[32m&amp#27;[1m"secret_sauce"&amp#27;[0m    &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_login_with_username_and_password(java.lang.String,java.lang.String)&amp#27;[0m
+17:29:54.908 [main] INFO  c.w.s.AuthenticationSteps - Error message is displayed
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mI should see an error message&amp#27;[0m                                          &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_should_see_an_error_message()&amp#27;[0m
+17:29:54.921 [main] INFO  c.w.s.AuthenticationSteps - Remained on login page
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI should remain on the login page&amp#27;[0m                                       &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_should_remain_on_the_login_page()&amp#27;[0m
+17:29:54.942 [main] INFO  com.waracle.pages.LoginPage - Error message displayed: Epic sadface: Sorry, this user has been locked out.
+17:29:54.942 [main] INFO  c.w.s.AuthenticationSteps - Verified error message contains: Sorry, this user has been locked out
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe error message should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"Sorry, this user has been locked out"&amp#27;[0m &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.the_error_message_should_contain(java.lang.String)&amp#27;[0m
+17:29:54.942 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Login failure with locked out user
+17:29:55.026 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+17:29:55.026 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+]]></system-out>
+    <system-err><![CDATA[Aug 10, 2025 5:29:49 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 138
+Aug 10, 2025 5:29:49 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 138.0.7204.185. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="User Authentication - Login with invalid credentials" classname="User Authentication" time="6.388">
+    <system-out><![CDATA[
+Scenario: Login with invalid credentials                                  &amp#27;[90m# src/test/resources/features/authentication.feature:20&amp#27;[0m
+17:29:55.629 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+17:29:55.630 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+17:30:01.141 [main] INFO  c.w.s.AuthenticationSteps - Navigated to login page
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the login page&amp#27;[0m                                            &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_am_on_the_login_page()&amp#27;[0m
+17:30:01.231 [main] INFO  com.waracle.pages.LoginPage - Entered username: invalid_user
+17:30:01.272 [main] INFO  com.waracle.pages.LoginPage - Entered password
+17:30:01.311 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+17:30:01.313 [main] WARN  com.waracle.pages.LoginPage - Login failed for user: invalid_user
+17:30:01.313 [main] INFO  c.w.s.AuthenticationSteps - Attempted login with username: invalid_user
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI login with username &amp#27;[0m&amp#27;[32m&amp#27;[1m"invalid_user"&amp#27;[0m&amp#27;[32m and password &amp#27;[0m&amp#27;[32m&amp#27;[1m"wrong_password"&amp#27;[0m &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_login_with_username_and_password(java.lang.String,java.lang.String)&amp#27;[0m
+17:30:01.320 [main] INFO  c.w.s.AuthenticationSteps - Error message is displayed
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mI should see an error message&amp#27;[0m                                      &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_should_see_an_error_message()&amp#27;[0m
+17:30:01.331 [main] INFO  c.w.s.AuthenticationSteps - Remained on login page
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI should remain on the login page&amp#27;[0m                                   &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_should_remain_on_the_login_page()&amp#27;[0m
+17:30:01.331 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Login with invalid credentials
+17:30:01.414 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+17:30:01.414 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+]]></system-out>
+    <system-err><![CDATA[Aug 10, 2025 5:29:55 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 138
+Aug 10, 2025 5:29:55 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 138.0.7204.185. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="User Authentication - Login with empty credentials" classname="User Authentication" time="6.267">
+    <system-out><![CDATA[
+Scenario: Login with empty credentials                        &amp#27;[90m# src/test/resources/features/authentication.feature:25&amp#27;[0m
+17:30:02.047 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+17:30:02.047 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+17:30:07.530 [main] INFO  c.w.s.AuthenticationSteps - Navigated to login page
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the login page&amp#27;[0m                                &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_am_on_the_login_page()&amp#27;[0m
+17:30:07.567 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+17:30:07.568 [main] INFO  c.w.s.AuthenticationSteps - Clicked login button without credentials
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI click the login button without entering credentials&amp#27;[0m  &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_click_the_login_button_without_entering_credentials()&amp#27;[0m
+17:30:07.575 [main] INFO  c.w.s.AuthenticationSteps - Error message is displayed
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mI should see an error message&amp#27;[0m                          &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_should_see_an_error_message()&amp#27;[0m
+17:30:07.595 [main] INFO  com.waracle.pages.LoginPage - Error message displayed: Epic sadface: Username is required
+17:30:07.595 [main] INFO  c.w.s.AuthenticationSteps - Verified error message contains: Username is required
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe error message should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"Username is required"&amp#27;[0m &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.the_error_message_should_contain(java.lang.String)&amp#27;[0m
+17:30:07.595 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Login with empty credentials
+17:30:07.680 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+17:30:07.680 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+]]></system-out>
+    <system-err><![CDATA[Aug 10, 2025 5:30:02 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 138
+Aug 10, 2025 5:30:02 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 138.0.7204.185. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="User Authentication - Successful logout" classname="User Authentication" time="8.013">
+    <system-out><![CDATA[
+Scenario: Successful logout                     &amp#27;[90m# src/test/resources/features/authentication.feature:30&amp#27;[0m
+17:30:08.250 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+17:30:08.250 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+17:30:13.703 [main] INFO  c.w.s.AuthenticationSteps - Navigated to login page
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the login page&amp#27;[0m                  &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_am_on_the_login_page()&amp#27;[0m
+17:30:13.810 [main] INFO  com.waracle.pages.LoginPage - Entered username: standard_user
+17:30:13.848 [main] INFO  com.waracle.pages.LoginPage - Entered password
+17:30:13.891 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+17:30:13.893 [main] INFO  com.waracle.pages.LoginPage - Login successful for user: standard_user
+17:30:13.916 [main] INFO  c.w.s.AuthenticationSteps - Successfully logged in as: standard_user
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am logged in as &amp#27;[0m&amp#27;[32m&amp#27;[1m"standard_user"&amp#27;[0m       &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_am_logged_in_as(java.lang.String)&amp#27;[0m
+17:30:14.546 [main] INFO  com.waracle.pages.ProductsPage - User logged out
+17:30:14.546 [main] INFO  c.w.s.AuthenticationSteps - Logged out from application
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI logout from the application&amp#27;[0m            &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_logout_from_the_application()&amp#27;[0m
+17:30:15.601 [main] INFO  c.w.s.AuthenticationSteps - Successfully redirected to login page
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mI should be redirected to the login page&amp#27;[0m &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_should_be_redirected_to_the_login_page()&amp#27;[0m
+17:30:15.602 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Successful logout
+17:30:15.694 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+17:30:15.694 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+]]></system-out>
+    <system-err><![CDATA[Aug 10, 2025 5:30:08 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 138
+Aug 10, 2025 5:30:08 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 138.0.7204.185. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Checkout Process - Complete checkout with valid information" classname="Checkout Process" time="12.748">
+    <system-out><![CDATA[
+Scenario: Complete checkout with valid information                   &amp#27;[90m# src/test/resources/features/checkout.feature:10&amp#27;[0m
+17:30:16.318 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+17:30:16.318 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+17:30:21.827 [main] INFO  com.waracle.pages.LoginPage - Entered username: standard_user
+17:30:21.865 [main] INFO  com.waracle.pages.LoginPage - Entered password
+17:30:21.907 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+17:30:21.909 [main] INFO  com.waracle.pages.LoginPage - Login successful for user: standard_user
+17:30:21.930 [main] INFO  c.w.s.AuthenticationSteps - Successfully logged in as: standard_user
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am logged in as &amp#27;[0m&amp#27;[32m&amp#27;[1m"standard_user"&amp#27;[0m                            &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_am_logged_in_as(java.lang.String)&amp#27;[0m
+17:30:21.974 [main] INFO  com.waracle.pages.ProductsPage - Added product to cart: Sauce Labs Backpack
+17:30:21.974 [main] INFO  c.w.s.ShoppingCartSteps - Added product to cart: Sauce Labs Backpack
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI have added &amp#27;[0m&amp#27;[32m&amp#27;[1m"Sauce Labs Backpack"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m                 &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.i_have_added_to_the_cart(java.lang.String)&amp#27;[0m
+17:30:21.989 [main] INFO  com.waracle.pages.ProductsPage - Current URL before cart navigation: https://qa-challenge.codesubmit.io/inventory.html
+17:30:25.037 [main] INFO  com.waracle.pages.ProductsPage - URL after cart navigation: https://qa-challenge.codesubmit.io/cart.html
+17:30:25.038 [main] INFO  com.waracle.pages.ProductsPage - Successfully navigated to cart page
+17:30:28.059 [main] INFO  com.waracle.pages.CartPage - Current URL: https://qa-challenge.codesubmit.io/cart.html
+17:30:28.060 [main] INFO  com.waracle.pages.CartPage - Cart page detected via URL
+17:30:28.060 [main] INFO  c.w.s.ShoppingCartSteps - Verified on cart page
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the cart page&amp#27;[0m                                        &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.i_am_on_the_cart_page()&amp#27;[0m
+17:30:28.130 [main] INFO  com.waracle.pages.CartPage - Proceeded to checkout
+17:30:28.131 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Proceeded to checkout
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI proceed to checkout&amp#27;[0m                                         &amp#27;[90m# com.waracle.stepdefinitions.CheckoutSteps.i_proceed_to_checkout()&amp#27;[0m
+17:30:28.233 [main] INFO  com.waracle.pages.CheckoutPage - Filled checkout information: John Doe 12345
+17:30:28.233 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Filled checkout information: John Doe 12345
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI fill in checkout information with &amp#27;[0m&amp#27;[32m&amp#27;[1m"John"&amp#27;[0m&amp#27;[32m, &amp#27;[0m&amp#27;[32m&amp#27;[1m"Doe"&amp#27;[0m&amp#27;[32m, and &amp#27;[0m&amp#27;[32m&amp#27;[1m"12345"&amp#27;[0m &amp#27;[90m# com.waracle.stepdefinitions.CheckoutSteps.i_fill_in_checkout_information_with_and(java.lang.String,java.lang.String,java.lang.String)&amp#27;[0m
+17:30:28.276 [main] INFO  com.waracle.pages.CheckoutPage - Clicked continue button
+17:30:28.276 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Continued to checkout overview
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI continue to overview&amp#27;[0m                                         &amp#27;[90m# com.waracle.stepdefinitions.CheckoutSteps.i_continue_to_overview()&amp#27;[0m
+17:30:28.311 [main] INFO  com.waracle.pages.CheckoutPage - Clicked finish button
+17:30:28.311 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Finished checkout
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI finish the checkout&amp#27;[0m                                          &amp#27;[90m# com.waracle.stepdefinitions.CheckoutSteps.i_finish_the_checkout()&amp#27;[0m
+17:30:28.330 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Verified on checkout complete page
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mI should see the checkout complete page&amp#27;[0m                       &amp#27;[90m# com.waracle.stepdefinitions.CheckoutSteps.i_should_see_the_checkout_complete_page()&amp#27;[0m
+17:30:28.352 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Verified order confirmation message
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI should see the order confirmation message&amp#27;[0m                    &amp#27;[90m# com.waracle.stepdefinitions.CheckoutSteps.i_should_see_the_order_confirmation_message()&amp#27;[0m
+17:30:28.352 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Complete checkout with valid information
+17:30:28.443 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+17:30:28.443 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+]]></system-out>
+    <system-err><![CDATA[Aug 10, 2025 5:30:16 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 138
+Aug 10, 2025 5:30:16 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 138.0.7204.185. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Checkout Process - Checkout with missing first name" classname="Checkout Process" time="12.728">
+    <system-out><![CDATA[
+Scenario: Checkout with missing first name                       &amp#27;[90m# src/test/resources/features/checkout.feature:19&amp#27;[0m
+17:30:29.030 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+17:30:29.030 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+17:30:34.616 [main] INFO  com.waracle.pages.LoginPage - Entered username: standard_user
+17:30:34.654 [main] INFO  com.waracle.pages.LoginPage - Entered password
+17:30:34.693 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+17:30:34.694 [main] INFO  com.waracle.pages.LoginPage - Login successful for user: standard_user
+17:30:34.717 [main] INFO  c.w.s.AuthenticationSteps - Successfully logged in as: standard_user
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am logged in as &amp#27;[0m&amp#27;[32m&amp#27;[1m"standard_user"&amp#27;[0m                        &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_am_logged_in_as(java.lang.String)&amp#27;[0m
+17:30:34.758 [main] INFO  com.waracle.pages.ProductsPage - Added product to cart: Sauce Labs Backpack
+17:30:34.758 [main] INFO  c.w.s.ShoppingCartSteps - Added product to cart: Sauce Labs Backpack
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI have added &amp#27;[0m&amp#27;[32m&amp#27;[1m"Sauce Labs Backpack"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m             &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.i_have_added_to_the_cart(java.lang.String)&amp#27;[0m
+17:30:34.774 [main] INFO  com.waracle.pages.ProductsPage - Current URL before cart navigation: https://qa-challenge.codesubmit.io/inventory.html
+17:30:37.819 [main] INFO  com.waracle.pages.ProductsPage - URL after cart navigation: https://qa-challenge.codesubmit.io/cart.html
+17:30:37.820 [main] INFO  com.waracle.pages.ProductsPage - Successfully navigated to cart page
+17:30:40.840 [main] INFO  com.waracle.pages.CartPage - Current URL: https://qa-challenge.codesubmit.io/cart.html
+17:30:40.841 [main] INFO  com.waracle.pages.CartPage - Cart page detected via URL
+17:30:40.841 [main] INFO  c.w.s.ShoppingCartSteps - Verified on cart page
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the cart page&amp#27;[0m                                    &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.i_am_on_the_cart_page()&amp#27;[0m
+17:30:40.920 [main] INFO  com.waracle.pages.CartPage - Proceeded to checkout
+17:30:40.920 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Proceeded to checkout
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI proceed to checkout&amp#27;[0m                                     &amp#27;[90m# com.waracle.stepdefinitions.CheckoutSteps.i_proceed_to_checkout()&amp#27;[0m
+17:30:41.016 [main] INFO  com.waracle.pages.CheckoutPage - Filled checkout information:  Doe 12345
+17:30:41.016 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Filled checkout information:  Doe 12345
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI fill in checkout information with &amp#27;[0m&amp#27;[32m&amp#27;[1m""&amp#27;[0m&amp#27;[32m, &amp#27;[0m&amp#27;[32m&amp#27;[1m"Doe"&amp#27;[0m&amp#27;[32m, and &amp#27;[0m&amp#27;[32m&amp#27;[1m"12345"&amp#27;[0m &amp#27;[90m# com.waracle.stepdefinitions.CheckoutSteps.i_fill_in_checkout_information_with_and(java.lang.String,java.lang.String,java.lang.String)&amp#27;[0m
+17:30:41.056 [main] INFO  com.waracle.pages.CheckoutPage - Clicked continue button
+17:30:41.056 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Continued to checkout overview
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI continue to overview&amp#27;[0m                                     &amp#27;[90m# com.waracle.stepdefinitions.CheckoutSteps.i_continue_to_overview()&amp#27;[0m
+17:30:41.067 [main] INFO  c.w.s.AuthenticationSteps - Error message is displayed
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mI should see an error message&amp#27;[0m                             &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_should_see_an_error_message()&amp#27;[0m
+17:30:41.083 [main] INFO  com.waracle.pages.LoginPage - Error message displayed: Error: First Name is required
+17:30:41.083 [main] INFO  c.w.s.AuthenticationSteps - Verified error message contains: First Name is required
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe error message should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"First Name is required"&amp#27;[0m  &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.the_error_message_should_contain(java.lang.String)&amp#27;[0m
+17:30:41.083 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Checkout with missing first name
+17:30:41.171 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+17:30:41.171 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+]]></system-out>
+    <system-err><![CDATA[Aug 10, 2025 5:30:29 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 138
+Aug 10, 2025 5:30:29 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 138.0.7204.185. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Checkout Process - Checkout with missing last name" classname="Checkout Process" time="12.684">
+    <system-out><![CDATA[
+Scenario: Checkout with missing last name                         &amp#27;[90m# src/test/resources/features/checkout.feature:27&amp#27;[0m
+17:30:41.770 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+17:30:41.770 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+17:30:47.290 [main] INFO  com.waracle.pages.LoginPage - Entered username: standard_user
+17:30:47.329 [main] INFO  com.waracle.pages.LoginPage - Entered password
+17:30:47.371 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+17:30:47.373 [main] INFO  com.waracle.pages.LoginPage - Login successful for user: standard_user
+17:30:47.408 [main] INFO  c.w.s.AuthenticationSteps - Successfully logged in as: standard_user
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am logged in as &amp#27;[0m&amp#27;[32m&amp#27;[1m"standard_user"&amp#27;[0m                         &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_am_logged_in_as(java.lang.String)&amp#27;[0m
+17:30:47.447 [main] INFO  com.waracle.pages.ProductsPage - Added product to cart: Sauce Labs Backpack
+17:30:47.447 [main] INFO  c.w.s.ShoppingCartSteps - Added product to cart: Sauce Labs Backpack
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI have added &amp#27;[0m&amp#27;[32m&amp#27;[1m"Sauce Labs Backpack"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m              &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.i_have_added_to_the_cart(java.lang.String)&amp#27;[0m
+17:30:47.460 [main] INFO  com.waracle.pages.ProductsPage - Current URL before cart navigation: https://qa-challenge.codesubmit.io/inventory.html
+17:30:50.505 [main] INFO  com.waracle.pages.ProductsPage - URL after cart navigation: https://qa-challenge.codesubmit.io/cart.html
+17:30:50.505 [main] INFO  com.waracle.pages.ProductsPage - Successfully navigated to cart page
+17:30:53.525 [main] INFO  com.waracle.pages.CartPage - Current URL: https://qa-challenge.codesubmit.io/cart.html
+17:30:53.526 [main] INFO  com.waracle.pages.CartPage - Cart page detected via URL
+17:30:53.526 [main] INFO  c.w.s.ShoppingCartSteps - Verified on cart page
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the cart page&amp#27;[0m                                     &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.i_am_on_the_cart_page()&amp#27;[0m
+17:30:53.607 [main] INFO  com.waracle.pages.CartPage - Proceeded to checkout
+17:30:53.607 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Proceeded to checkout
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI proceed to checkout&amp#27;[0m                                      &amp#27;[90m# com.waracle.stepdefinitions.CheckoutSteps.i_proceed_to_checkout()&amp#27;[0m
+17:30:53.707 [main] INFO  com.waracle.pages.CheckoutPage - Filled checkout information: John  12345
+17:30:53.707 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Filled checkout information: John  12345
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI fill in checkout information with &amp#27;[0m&amp#27;[32m&amp#27;[1m"John"&amp#27;[0m&amp#27;[32m, &amp#27;[0m&amp#27;[32m&amp#27;[1m""&amp#27;[0m&amp#27;[32m, and &amp#27;[0m&amp#27;[32m&amp#27;[1m"12345"&amp#27;[0m &amp#27;[90m# com.waracle.stepdefinitions.CheckoutSteps.i_fill_in_checkout_information_with_and(java.lang.String,java.lang.String,java.lang.String)&amp#27;[0m
+17:30:53.747 [main] INFO  com.waracle.pages.CheckoutPage - Clicked continue button
+17:30:53.747 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Continued to checkout overview
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI continue to overview&amp#27;[0m                                      &amp#27;[90m# com.waracle.stepdefinitions.CheckoutSteps.i_continue_to_overview()&amp#27;[0m
+17:30:53.754 [main] INFO  c.w.s.AuthenticationSteps - Error message is displayed
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mI should see an error message&amp#27;[0m                              &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_should_see_an_error_message()&amp#27;[0m
+17:30:53.770 [main] INFO  com.waracle.pages.LoginPage - Error message displayed: Error: Last Name is required
+17:30:53.770 [main] INFO  c.w.s.AuthenticationSteps - Verified error message contains: Last Name is required
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe error message should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"Last Name is required"&amp#27;[0m    &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.the_error_message_should_contain(java.lang.String)&amp#27;[0m
+17:30:53.771 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Checkout with missing last name
+17:30:53.855 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+17:30:53.855 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+]]></system-out>
+    <system-err><![CDATA[Aug 10, 2025 5:30:41 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 138
+Aug 10, 2025 5:30:41 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 138.0.7204.185. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Checkout Process - Checkout with missing postal code" classname="Checkout Process" time="12.675">
+    <system-out><![CDATA[
+Scenario: Checkout with missing postal code                      &amp#27;[90m# src/test/resources/features/checkout.feature:35&amp#27;[0m
+17:30:54.457 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+17:30:54.457 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+17:30:59.960 [main] INFO  com.waracle.pages.LoginPage - Entered username: standard_user
+17:31:00.000 [main] INFO  com.waracle.pages.LoginPage - Entered password
+17:31:00.042 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+17:31:00.044 [main] INFO  com.waracle.pages.LoginPage - Login successful for user: standard_user
+17:31:00.079 [main] INFO  c.w.s.AuthenticationSteps - Successfully logged in as: standard_user
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am logged in as &amp#27;[0m&amp#27;[32m&amp#27;[1m"standard_user"&amp#27;[0m                        &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_am_logged_in_as(java.lang.String)&amp#27;[0m
+17:31:00.116 [main] INFO  com.waracle.pages.ProductsPage - Added product to cart: Sauce Labs Backpack
+17:31:00.117 [main] INFO  c.w.s.ShoppingCartSteps - Added product to cart: Sauce Labs Backpack
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI have added &amp#27;[0m&amp#27;[32m&amp#27;[1m"Sauce Labs Backpack"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m             &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.i_have_added_to_the_cart(java.lang.String)&amp#27;[0m
+17:31:00.130 [main] INFO  com.waracle.pages.ProductsPage - Current URL before cart navigation: https://qa-challenge.codesubmit.io/inventory.html
+17:31:03.180 [main] INFO  com.waracle.pages.ProductsPage - URL after cart navigation: https://qa-challenge.codesubmit.io/cart.html
+17:31:03.181 [main] INFO  com.waracle.pages.ProductsPage - Successfully navigated to cart page
+17:31:06.199 [main] INFO  com.waracle.pages.CartPage - Current URL: https://qa-challenge.codesubmit.io/cart.html
+17:31:06.200 [main] INFO  com.waracle.pages.CartPage - Cart page detected via URL
+17:31:06.201 [main] INFO  c.w.s.ShoppingCartSteps - Verified on cart page
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the cart page&amp#27;[0m                                    &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.i_am_on_the_cart_page()&amp#27;[0m
+17:31:06.268 [main] INFO  com.waracle.pages.CartPage - Proceeded to checkout
+17:31:06.268 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Proceeded to checkout
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI proceed to checkout&amp#27;[0m                                     &amp#27;[90m# com.waracle.stepdefinitions.CheckoutSteps.i_proceed_to_checkout()&amp#27;[0m
+17:31:06.378 [main] INFO  com.waracle.pages.CheckoutPage - Filled checkout information: John Doe 
+17:31:06.378 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Filled checkout information: John Doe 
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI fill in checkout information with &amp#27;[0m&amp#27;[32m&amp#27;[1m"John"&amp#27;[0m&amp#27;[32m, &amp#27;[0m&amp#27;[32m&amp#27;[1m"Doe"&amp#27;[0m&amp#27;[32m, and &amp#27;[0m&amp#27;[32m&amp#27;[1m""&amp#27;[0m  &amp#27;[90m# com.waracle.stepdefinitions.CheckoutSteps.i_fill_in_checkout_information_with_and(java.lang.String,java.lang.String,java.lang.String)&amp#27;[0m
+17:31:06.416 [main] INFO  com.waracle.pages.CheckoutPage - Clicked continue button
+17:31:06.416 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Continued to checkout overview
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI continue to overview&amp#27;[0m                                     &amp#27;[90m# com.waracle.stepdefinitions.CheckoutSteps.i_continue_to_overview()&amp#27;[0m
+17:31:06.424 [main] INFO  c.w.s.AuthenticationSteps - Error message is displayed
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mI should see an error message&amp#27;[0m                             &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_should_see_an_error_message()&amp#27;[0m
+17:31:06.440 [main] INFO  com.waracle.pages.LoginPage - Error message displayed: Error: Postal Code is required
+17:31:06.440 [main] INFO  c.w.s.AuthenticationSteps - Verified error message contains: Postal Code is required
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe error message should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"Postal Code is required"&amp#27;[0m &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.the_error_message_should_contain(java.lang.String)&amp#27;[0m
+17:31:06.440 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Checkout with missing postal code
+17:31:06.530 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+17:31:06.530 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+]]></system-out>
+    <system-err><![CDATA[Aug 10, 2025 5:30:54 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 138
+Aug 10, 2025 5:30:54 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 138.0.7204.185. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Checkout Process - Cancel checkout and return to cart" classname="Checkout Process" time="14.107">
+    <system-out><![CDATA[
+Scenario: Cancel checkout and return to cart         &amp#27;[90m# src/test/resources/features/checkout.feature:43&amp#27;[0m
+17:31:07.110 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+17:31:07.110 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+17:31:12.672 [main] INFO  com.waracle.pages.LoginPage - Entered username: standard_user
+17:31:12.711 [main] INFO  com.waracle.pages.LoginPage - Entered password
+17:31:12.753 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+17:31:12.755 [main] INFO  com.waracle.pages.LoginPage - Login successful for user: standard_user
+17:31:12.786 [main] INFO  c.w.s.AuthenticationSteps - Successfully logged in as: standard_user
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am logged in as &amp#27;[0m&amp#27;[32m&amp#27;[1m"standard_user"&amp#27;[0m            &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_am_logged_in_as(java.lang.String)&amp#27;[0m
+17:31:12.826 [main] INFO  com.waracle.pages.ProductsPage - Added product to cart: Sauce Labs Backpack
+17:31:12.826 [main] INFO  c.w.s.ShoppingCartSteps - Added product to cart: Sauce Labs Backpack
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI have added &amp#27;[0m&amp#27;[32m&amp#27;[1m"Sauce Labs Backpack"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.i_have_added_to_the_cart(java.lang.String)&amp#27;[0m
+17:31:12.838 [main] INFO  com.waracle.pages.ProductsPage - Current URL before cart navigation: https://qa-challenge.codesubmit.io/inventory.html
+17:31:15.884 [main] INFO  com.waracle.pages.ProductsPage - URL after cart navigation: https://qa-challenge.codesubmit.io/cart.html
+17:31:15.884 [main] INFO  com.waracle.pages.ProductsPage - Successfully navigated to cart page
+17:31:18.906 [main] INFO  com.waracle.pages.CartPage - Current URL: https://qa-challenge.codesubmit.io/cart.html
+17:31:18.907 [main] INFO  com.waracle.pages.CartPage - Cart page detected via URL
+17:31:18.907 [main] INFO  c.w.s.ShoppingCartSteps - Verified on cart page
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the cart page&amp#27;[0m                        &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.i_am_on_the_cart_page()&amp#27;[0m
+17:31:18.984 [main] INFO  com.waracle.pages.CartPage - Proceeded to checkout
+17:31:18.985 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Proceeded to checkout
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI proceed to checkout&amp#27;[0m                         &amp#27;[90m# com.waracle.stepdefinitions.CheckoutSteps.i_proceed_to_checkout()&amp#27;[0m
+17:31:19.019 [main] INFO  com.waracle.pages.CheckoutPage - Clicked cancel button
+17:31:19.019 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Cancelled checkout
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI cancel the checkout&amp#27;[0m                          &amp#27;[90m# com.waracle.stepdefinitions.CheckoutSteps.i_cancel_the_checkout()&amp#27;[0m
+17:31:20.537 [main] INFO  com.waracle.pages.CartPage - Current URL: https://qa-challenge.codesubmit.io/cart.html
+17:31:20.537 [main] INFO  com.waracle.pages.CartPage - Cart page detected via URL
+17:31:20.537 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Verified redirected to cart page
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mI should be redirected to the cart page&amp#27;[0m       &amp#27;[90m# com.waracle.stepdefinitions.CheckoutSteps.i_should_be_redirected_to_the_cart_page()&amp#27;[0m
+17:31:20.539 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Cancel checkout and return to cart
+17:31:20.636 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+17:31:20.636 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+]]></system-out>
+    <system-err><![CDATA[Aug 10, 2025 5:31:07 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 138
+Aug 10, 2025 5:31:07 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 138.0.7204.185. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Checkout Process - Verify order summary" classname="Checkout Process" time="12.723">
+    <system-out><![CDATA[
+Scenario: Verify order summary                                       &amp#27;[90m# src/test/resources/features/checkout.feature:49&amp#27;[0m
+17:31:21.218 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+17:31:21.218 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+17:31:26.782 [main] INFO  com.waracle.pages.LoginPage - Entered username: standard_user
+17:31:26.817 [main] INFO  com.waracle.pages.LoginPage - Entered password
+17:31:26.867 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+17:31:26.869 [main] INFO  com.waracle.pages.LoginPage - Login successful for user: standard_user
+17:31:26.891 [main] INFO  c.w.s.AuthenticationSteps - Successfully logged in as: standard_user
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am logged in as &amp#27;[0m&amp#27;[32m&amp#27;[1m"standard_user"&amp#27;[0m                            &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_am_logged_in_as(java.lang.String)&amp#27;[0m
+17:31:26.928 [main] INFO  com.waracle.pages.ProductsPage - Added product to cart: Sauce Labs Backpack
+17:31:26.928 [main] INFO  c.w.s.ShoppingCartSteps - Added product to cart: Sauce Labs Backpack
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI have added &amp#27;[0m&amp#27;[32m&amp#27;[1m"Sauce Labs Backpack"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m                 &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.i_have_added_to_the_cart(java.lang.String)&amp#27;[0m
+17:31:26.945 [main] INFO  com.waracle.pages.ProductsPage - Current URL before cart navigation: https://qa-challenge.codesubmit.io/inventory.html
+17:31:29.989 [main] INFO  com.waracle.pages.ProductsPage - URL after cart navigation: https://qa-challenge.codesubmit.io/cart.html
+17:31:29.989 [main] INFO  com.waracle.pages.ProductsPage - Successfully navigated to cart page
+17:31:33.007 [main] INFO  com.waracle.pages.CartPage - Current URL: https://qa-challenge.codesubmit.io/cart.html
+17:31:33.008 [main] INFO  com.waracle.pages.CartPage - Cart page detected via URL
+17:31:33.008 [main] INFO  c.w.s.ShoppingCartSteps - Verified on cart page
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the cart page&amp#27;[0m                                        &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.i_am_on_the_cart_page()&amp#27;[0m
+17:31:33.076 [main] INFO  com.waracle.pages.CartPage - Proceeded to checkout
+17:31:33.076 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Proceeded to checkout
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI proceed to checkout&amp#27;[0m                                         &amp#27;[90m# com.waracle.stepdefinitions.CheckoutSteps.i_proceed_to_checkout()&amp#27;[0m
+17:31:33.192 [main] INFO  com.waracle.pages.CheckoutPage - Filled checkout information: John Doe 12345
+17:31:33.192 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Filled checkout information: John Doe 12345
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI fill in checkout information with &amp#27;[0m&amp#27;[32m&amp#27;[1m"John"&amp#27;[0m&amp#27;[32m, &amp#27;[0m&amp#27;[32m&amp#27;[1m"Doe"&amp#27;[0m&amp#27;[32m, and &amp#27;[0m&amp#27;[32m&amp#27;[1m"12345"&amp#27;[0m &amp#27;[90m# com.waracle.stepdefinitions.CheckoutSteps.i_fill_in_checkout_information_with_and(java.lang.String,java.lang.String,java.lang.String)&amp#27;[0m
+17:31:33.231 [main] INFO  com.waracle.pages.CheckoutPage - Clicked continue button
+17:31:33.231 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Continued to checkout overview
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI continue to overview&amp#27;[0m                                         &amp#27;[90m# com.waracle.stepdefinitions.CheckoutSteps.i_continue_to_overview()&amp#27;[0m
+17:31:33.253 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Verified on checkout overview page
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mI should see the checkout overview page&amp#27;[0m                       &amp#27;[90m# com.waracle.stepdefinitions.CheckoutSteps.i_should_see_the_checkout_overview_page()&amp#27;[0m
+17:31:33.263 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Verified items are displayed in order summary
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI should see the items in my order&amp#27;[0m                             &amp#27;[90m# com.waracle.stepdefinitions.CheckoutSteps.i_should_see_the_items_in_my_order()&amp#27;[0m
+17:31:33.274 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Verified total price with tax is displayed: Total: $32.39
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI should see the total price including tax&amp#27;[0m                     &amp#27;[90m# com.waracle.stepdefinitions.CheckoutSteps.i_should_see_the_total_price_including_tax()&amp#27;[0m
+17:31:33.274 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Verify order summary
+17:31:33.359 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+17:31:33.360 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+]]></system-out>
+    <system-err><![CDATA[Aug 10, 2025 5:31:21 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 138
+Aug 10, 2025 5:31:21 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 138.0.7204.185. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Shopping Cart Functionality - Add single item to cart" classname="Shopping Cart Functionality" time="11.532">
+    <system-out><![CDATA[
+Scenario: Add single item to cart                   &amp#27;[90m# src/test/resources/features/shopping_cart.feature:10&amp#27;[0m
+17:31:33.982 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+17:31:33.982 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+17:31:39.473 [main] INFO  com.waracle.pages.LoginPage - Entered username: standard_user
+17:31:39.511 [main] INFO  com.waracle.pages.LoginPage - Entered password
+17:31:39.551 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+17:31:39.564 [main] INFO  com.waracle.pages.LoginPage - Login successful for user: standard_user
+17:31:39.585 [main] INFO  c.w.s.AuthenticationSteps - Successfully logged in as: standard_user
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am logged in as &amp#27;[0m&amp#27;[32m&amp#27;[1m"standard_user"&amp#27;[0m           &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_am_logged_in_as(java.lang.String)&amp#27;[0m
+17:31:39.601 [main] INFO  c.w.s.ShoppingCartSteps - Verified on products page
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI am on the products page&amp#27;[0m                     &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.i_am_on_the_products_page()&amp#27;[0m
+17:31:39.639 [main] INFO  com.waracle.pages.ProductsPage - Added product to cart: Sauce Labs Backpack
+17:31:39.639 [main] INFO  c.w.s.ShoppingCartSteps - Added product to cart: Sauce Labs Backpack
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI add &amp#27;[0m&amp#27;[32m&amp#27;[1m"Sauce Labs Backpack"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m      &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.i_add_to_the_cart(java.lang.String)&amp#27;[0m
+17:31:41.682 [main] INFO  com.waracle.pages.ProductsPage - Cart badge shows: 1
+17:31:41.684 [main] INFO  c.w.s.ShoppingCartSteps - Verified cart shows 1 items
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe cart should show &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m item&amp#27;[0m                  &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.the_cart_should_show_items(int)&amp#27;[0m
+17:31:41.708 [main] INFO  com.waracle.pages.ProductsPage - Current URL before cart navigation: https://qa-challenge.codesubmit.io/inventory.html
+17:31:44.769 [main] INFO  com.waracle.pages.ProductsPage - URL after cart navigation: https://qa-challenge.codesubmit.io/cart.html
+17:31:44.769 [main] INFO  com.waracle.pages.ProductsPage - Successfully navigated to cart page
+17:31:44.799 [main] INFO  c.w.s.ShoppingCartSteps - Verified cart contains: Sauce Labs Backpack
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe cart should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"Sauce Labs Backpack"&amp#27;[0m &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.the_cart_should_contain(java.lang.String)&amp#27;[0m
+17:31:44.799 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Add single item to cart
+17:31:44.892 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+17:31:44.892 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+]]></system-out>
+    <system-err><![CDATA[Aug 10, 2025 5:31:33 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 138
+Aug 10, 2025 5:31:33 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 138.0.7204.185. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Shopping Cart Functionality - Add multiple items to cart" classname="Shopping Cart Functionality" time="8.448">
+    <system-out><![CDATA[
+Scenario: Add multiple items to cart            &amp#27;[90m# src/test/resources/features/shopping_cart.feature:15&amp#27;[0m
+17:31:45.506 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+17:31:45.506 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+17:31:50.993 [main] INFO  com.waracle.pages.LoginPage - Entered username: standard_user
+17:31:51.033 [main] INFO  com.waracle.pages.LoginPage - Entered password
+17:31:51.074 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+17:31:51.075 [main] INFO  com.waracle.pages.LoginPage - Login successful for user: standard_user
+17:31:51.111 [main] INFO  c.w.s.AuthenticationSteps - Successfully logged in as: standard_user
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am logged in as &amp#27;[0m&amp#27;[32m&amp#27;[1m"standard_user"&amp#27;[0m       &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_am_logged_in_as(java.lang.String)&amp#27;[0m
+17:31:51.127 [main] INFO  c.w.s.ShoppingCartSteps - Verified on products page
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI am on the products page&amp#27;[0m                 &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.i_am_on_the_products_page()&amp#27;[0m
+17:31:51.164 [main] INFO  com.waracle.pages.ProductsPage - Added product to cart: Sauce Labs Backpack
+17:31:51.164 [main] INFO  c.w.s.ShoppingCartSteps - Added product to cart: Sauce Labs Backpack
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI add &amp#27;[0m&amp#27;[32m&amp#27;[1m"Sauce Labs Backpack"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m  &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.i_add_to_the_cart(java.lang.String)&amp#27;[0m
+17:31:51.207 [main] INFO  com.waracle.pages.ProductsPage - Added product to cart: Sauce Labs Bike Light
+17:31:51.207 [main] INFO  c.w.s.ShoppingCartSteps - Added product to cart: Sauce Labs Bike Light
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI add &amp#27;[0m&amp#27;[32m&amp#27;[1m"Sauce Labs Bike Light"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.i_add_to_the_cart(java.lang.String)&amp#27;[0m
+17:31:53.249 [main] INFO  com.waracle.pages.ProductsPage - Cart badge shows: 2
+17:31:53.250 [main] INFO  c.w.s.ShoppingCartSteps - Verified cart shows 2 items
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe cart should show &amp#27;[0m&amp#27;[32m&amp#27;[1m2&amp#27;[0m&amp#27;[32m items&amp#27;[0m             &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.the_cart_should_show_items(int)&amp#27;[0m
+17:31:53.250 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Add multiple items to cart
+17:31:53.340 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+17:31:53.341 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+]]></system-out>
+    <system-err><![CDATA[Aug 10, 2025 5:31:45 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 138
+Aug 10, 2025 5:31:45 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 138.0.7204.185. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Shopping Cart Functionality - Remove item from cart" classname="Shopping Cart Functionality" time="19.512">
+    <system-out><![CDATA[
+Scenario: Remove item from cart                        &amp#27;[90m# src/test/resources/features/shopping_cart.feature:20&amp#27;[0m
+17:31:53.912 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+17:31:53.912 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+17:31:59.404 [main] INFO  com.waracle.pages.LoginPage - Entered username: standard_user
+17:31:59.442 [main] INFO  com.waracle.pages.LoginPage - Entered password
+17:31:59.491 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+17:31:59.493 [main] INFO  com.waracle.pages.LoginPage - Login successful for user: standard_user
+17:31:59.517 [main] INFO  c.w.s.AuthenticationSteps - Successfully logged in as: standard_user
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am logged in as &amp#27;[0m&amp#27;[32m&amp#27;[1m"standard_user"&amp#27;[0m              &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_am_logged_in_as(java.lang.String)&amp#27;[0m
+17:31:59.532 [main] INFO  c.w.s.ShoppingCartSteps - Verified on products page
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI am on the products page&amp#27;[0m                        &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.i_am_on_the_products_page()&amp#27;[0m
+17:31:59.568 [main] INFO  com.waracle.pages.ProductsPage - Added product to cart: Sauce Labs Backpack
+17:31:59.568 [main] INFO  c.w.s.ShoppingCartSteps - Added product to cart: Sauce Labs Backpack
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI have added &amp#27;[0m&amp#27;[32m&amp#27;[1m"Sauce Labs Backpack"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.i_have_added_to_the_cart(java.lang.String)&amp#27;[0m
+17:31:59.582 [main] INFO  com.waracle.pages.ProductsPage - Current URL before cart navigation: https://qa-challenge.codesubmit.io/inventory.html
+17:32:02.628 [main] INFO  com.waracle.pages.ProductsPage - URL after cart navigation: https://qa-challenge.codesubmit.io/cart.html
+17:32:02.629 [main] INFO  com.waracle.pages.ProductsPage - Successfully navigated to cart page
+17:32:02.630 [main] INFO  c.w.s.ShoppingCartSteps - Navigated to cart page
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI go to the cart page&amp#27;[0m                           &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.i_go_to_the_cart_page()&amp#27;[0m
+17:32:02.697 [main] INFO  com.waracle.pages.CartPage - Removed item from cart: Sauce Labs Backpack
+17:32:02.697 [main] INFO  c.w.s.ShoppingCartSteps - Removed product from cart: Sauce Labs Backpack
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI remove &amp#27;[0m&amp#27;[32m&amp#27;[1m"Sauce Labs Backpack"&amp#27;[0m&amp#27;[32m from the cart&amp#27;[0m     &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.i_remove_from_the_cart(java.lang.String)&amp#27;[0m
+17:32:12.759 [main] INFO  c.w.s.ShoppingCartSteps - Verified cart is empty
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe cart should be empty&amp#27;[0m                        &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.the_cart_should_be_empty()&amp#27;[0m
+17:32:12.761 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Remove item from cart
+17:32:12.852 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+17:32:12.852 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+]]></system-out>
+    <system-err><![CDATA[Aug 10, 2025 5:31:53 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 138
+Aug 10, 2025 5:31:53 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 138.0.7204.185. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Shopping Cart Functionality - View cart contents" classname="Shopping Cart Functionality" time="10.896">
+    <system-out><![CDATA[
+Scenario: View cart contents                           &amp#27;[90m# src/test/resources/features/shopping_cart.feature:26&amp#27;[0m
+17:32:13.411 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+17:32:13.412 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+17:32:18.918 [main] INFO  com.waracle.pages.LoginPage - Entered username: standard_user
+17:32:18.955 [main] INFO  com.waracle.pages.LoginPage - Entered password
+17:32:19.005 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+17:32:19.010 [main] INFO  com.waracle.pages.LoginPage - Login successful for user: standard_user
+17:32:19.031 [main] INFO  c.w.s.AuthenticationSteps - Successfully logged in as: standard_user
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am logged in as &amp#27;[0m&amp#27;[32m&amp#27;[1m"standard_user"&amp#27;[0m              &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_am_logged_in_as(java.lang.String)&amp#27;[0m
+17:32:19.046 [main] INFO  c.w.s.ShoppingCartSteps - Verified on products page
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI am on the products page&amp#27;[0m                        &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.i_am_on_the_products_page()&amp#27;[0m
+17:32:19.083 [main] INFO  com.waracle.pages.ProductsPage - Added product to cart: Sauce Labs Backpack
+17:32:19.083 [main] INFO  c.w.s.ShoppingCartSteps - Added product to cart: Sauce Labs Backpack
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI have added &amp#27;[0m&amp#27;[32m&amp#27;[1m"Sauce Labs Backpack"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.i_have_added_to_the_cart(java.lang.String)&amp#27;[0m
+17:32:19.098 [main] INFO  com.waracle.pages.ProductsPage - Current URL before cart navigation: https://qa-challenge.codesubmit.io/inventory.html
+17:32:22.142 [main] INFO  com.waracle.pages.ProductsPage - URL after cart navigation: https://qa-challenge.codesubmit.io/cart.html
+17:32:22.142 [main] INFO  com.waracle.pages.ProductsPage - Successfully navigated to cart page
+17:32:22.143 [main] INFO  c.w.s.ShoppingCartSteps - Navigated to cart page
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI go to the cart page&amp#27;[0m                           &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.i_go_to_the_cart_page()&amp#27;[0m
+17:32:23.650 [main] INFO  com.waracle.pages.CartPage - Current URL: https://qa-challenge.codesubmit.io/cart.html
+17:32:23.650 [main] INFO  com.waracle.pages.CartPage - Cart page detected via URL
+17:32:23.650 [main] INFO  c.w.s.ShoppingCartSteps - Verified on cart page
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mI should see the cart page&amp#27;[0m                      &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.i_should_see_the_cart_page()&amp#27;[0m
+17:32:23.659 [main] INFO  c.w.s.ShoppingCartSteps - Verified product in cart: Sauce Labs Backpack
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI should see &amp#27;[0m&amp#27;[32m&amp#27;[1m"Sauce Labs Backpack"&amp#27;[0m&amp#27;[32m in the cart&amp#27;[0m   &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.i_should_see_in_the_cart(java.lang.String)&amp#27;[0m
+17:32:23.664 [main] INFO  c.w.s.ShoppingCartSteps - Verified item price is displayed
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI should see the correct price for the item&amp#27;[0m      &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.i_should_see_the_correct_price_for_the_item()&amp#27;[0m
+17:32:23.664 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: View cart contents
+17:32:23.749 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+17:32:23.749 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+]]></system-out>
+    <system-err><![CDATA[Aug 10, 2025 5:32:13 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 138
+Aug 10, 2025 5:32:13 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 138.0.7204.185. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Shopping Cart Functionality - Continue shopping from cart" classname="Shopping Cart Functionality" time="12.544">
+    <system-out><![CDATA[
+Scenario: Continue shopping from cart                  &amp#27;[90m# src/test/resources/features/shopping_cart.feature:33&amp#27;[0m
+17:32:24.360 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+17:32:24.360 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+17:32:29.882 [main] INFO  com.waracle.pages.LoginPage - Entered username: standard_user
+17:32:29.918 [main] INFO  com.waracle.pages.LoginPage - Entered password
+17:32:29.959 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+17:32:29.970 [main] INFO  com.waracle.pages.LoginPage - Login successful for user: standard_user
+17:32:29.990 [main] INFO  c.w.s.AuthenticationSteps - Successfully logged in as: standard_user
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am logged in as &amp#27;[0m&amp#27;[32m&amp#27;[1m"standard_user"&amp#27;[0m              &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_am_logged_in_as(java.lang.String)&amp#27;[0m
+17:32:30.006 [main] INFO  c.w.s.ShoppingCartSteps - Verified on products page
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI am on the products page&amp#27;[0m                        &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.i_am_on_the_products_page()&amp#27;[0m
+17:32:30.042 [main] INFO  com.waracle.pages.ProductsPage - Added product to cart: Sauce Labs Backpack
+17:32:30.042 [main] INFO  c.w.s.ShoppingCartSteps - Added product to cart: Sauce Labs Backpack
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI have added &amp#27;[0m&amp#27;[32m&amp#27;[1m"Sauce Labs Backpack"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.i_have_added_to_the_cart(java.lang.String)&amp#27;[0m
+17:32:30.055 [main] INFO  com.waracle.pages.ProductsPage - Current URL before cart navigation: https://qa-challenge.codesubmit.io/inventory.html
+17:32:33.098 [main] INFO  com.waracle.pages.ProductsPage - URL after cart navigation: https://qa-challenge.codesubmit.io/cart.html
+17:32:33.098 [main] INFO  com.waracle.pages.ProductsPage - Successfully navigated to cart page
+17:32:36.110 [main] INFO  com.waracle.pages.CartPage - Current URL: https://qa-challenge.codesubmit.io/cart.html
+17:32:36.110 [main] INFO  com.waracle.pages.CartPage - Cart page detected via URL
+17:32:36.110 [main] INFO  c.w.s.ShoppingCartSteps - Verified on cart page
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI am on the cart page&amp#27;[0m                            &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.i_am_on_the_cart_page()&amp#27;[0m
+17:32:36.182 [main] INFO  com.waracle.pages.CartPage - Continued shopping
+17:32:36.182 [main] INFO  c.w.s.ShoppingCartSteps - Clicked continue shopping
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI click continue shopping&amp#27;[0m                       &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.i_click_continue_shopping()&amp#27;[0m
+17:32:36.200 [main] INFO  c.w.s.AuthenticationSteps - Successfully redirected to products page
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mI should be redirected to the products page&amp#27;[0m     &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_should_be_redirected_to_the_products_page()&amp#27;[0m
+17:32:36.201 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Continue shopping from cart
+17:32:36.292 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+17:32:36.292 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+]]></system-out>
+    <system-err><![CDATA[Aug 10, 2025 5:32:24 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 138
+Aug 10, 2025 5:32:24 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 138.0.7204.185. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="User Specific Behavior - Problem user with image loading issues" classname="User Specific Behavior" time="6.274">
+    <system-out><![CDATA[
+Scenario: Problem user with image loading issues                        &amp#27;[90m# src/test/resources/features/user_specific_behavior.feature:6&amp#27;[0m
+17:32:36.866 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+17:32:36.866 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+17:32:42.284 [main] INFO  c.w.s.AuthenticationSteps - Navigated to login page
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the login page&amp#27;[0m                                          &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_am_on_the_login_page()&amp#27;[0m
+17:32:42.364 [main] INFO  com.waracle.pages.LoginPage - Entered username: problem_user
+17:32:42.400 [main] INFO  com.waracle.pages.LoginPage - Entered password
+17:32:42.441 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+17:32:42.454 [main] INFO  com.waracle.pages.LoginPage - Login successful for user: problem_user
+17:32:42.454 [main] INFO  c.w.s.AuthenticationSteps - Attempted login with username: problem_user
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI login with username &amp#27;[0m&amp#27;[32m&amp#27;[1m"problem_user"&amp#27;[0m&amp#27;[32m and password &amp#27;[0m&amp#27;[32m&amp#27;[1m"secret_sauce"&amp#27;[0m &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_login_with_username_and_password(java.lang.String,java.lang.String)&amp#27;[0m
+17:32:42.473 [main] INFO  c.w.s.AuthenticationSteps - Successfully redirected to products page
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mI should be redirected to the products page&amp#27;[0m                      &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_should_be_redirected_to_the_products_page()&amp#27;[0m
+17:32:42.483 [main] WARN  com.waracle.pages.ProductsPage - Image not loaded properly: null
+17:32:42.483 [main] INFO  c.w.s.UserSpecificSteps - Verified that images are not loading properly for problem user
+  &amp#27;[32mBut &amp#27;[0m&amp#27;[32mthe product images should not load properly&amp#27;[0m                       &amp#27;[90m# com.waracle.stepdefinitions.UserSpecificSteps.the_product_images_should_not_load_properly()&amp#27;[0m
+17:32:42.483 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Problem user with image loading issues
+17:32:42.567 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+17:32:42.567 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+]]></system-out>
+    <system-err><![CDATA[Aug 10, 2025 5:32:36 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 138
+Aug 10, 2025 5:32:36 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 138.0.7204.185. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="User Specific Behavior - Performance glitch user with slow loading" classname="User Specific Behavior" time="15.4">
+    <system-out><![CDATA[
+Scenario: Performance glitch user with slow loading                                &amp#27;[90m# src/test/resources/features/user_specific_behavior.feature:12&amp#27;[0m
+17:32:43.157 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+17:32:43.157 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+17:32:48.598 [main] INFO  c.w.s.AuthenticationSteps - Navigated to login page
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the login page&amp#27;[0m                                                     &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_am_on_the_login_page()&amp#27;[0m
+17:32:48.678 [main] INFO  com.waracle.pages.LoginPage - Entered username: performance_glitch_user
+17:32:48.714 [main] INFO  com.waracle.pages.LoginPage - Entered password
+17:32:53.758 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+17:32:53.760 [main] INFO  com.waracle.pages.LoginPage - Login successful for user: performance_glitch_user
+17:32:53.760 [main] INFO  c.w.s.AuthenticationSteps - Attempted login with username: performance_glitch_user
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI login with username &amp#27;[0m&amp#27;[32m&amp#27;[1m"performance_glitch_user"&amp#27;[0m&amp#27;[32m and password &amp#27;[0m&amp#27;[32m&amp#27;[1m"secret_sauce"&amp#27;[0m &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_login_with_username_and_password(java.lang.String,java.lang.String)&amp#27;[0m
+17:32:53.780 [main] INFO  c.w.s.AuthenticationSteps - Successfully redirected to products page
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mI should be redirected to the products page&amp#27;[0m                                 &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_should_be_redirected_to_the_products_page()&amp#27;[0m
+17:32:53.796 [main] INFO  c.w.s.UserSpecificSteps - Verified page loaded despite performance glitch
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe page should load within acceptable time limits&amp#27;[0m                           &amp#27;[90m# com.waracle.stepdefinitions.UserSpecificSteps.the_page_should_load_within_acceptable_time_limits()&amp#27;[0m
+17:32:53.833 [main] INFO  com.waracle.pages.ProductsPage - Added first product to cart: Sauce Labs Backpack
+17:32:57.875 [main] INFO  com.waracle.pages.ProductsPage - Cart badge shows: 1
+17:32:57.875 [main] INFO  c.w.s.UserSpecificSteps - Cart count after adding item: 1
+17:32:57.875 [main] INFO  c.w.s.UserSpecificSteps - Verified all functionality works for performance glitch user
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mall functionality should work as expected&amp#27;[0m                                    &amp#27;[90m# com.waracle.stepdefinitions.UserSpecificSteps.all_functionality_should_work_as_expected()&amp#27;[0m
+17:32:57.876 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Performance glitch user with slow loading
+17:32:57.967 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+17:32:57.967 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+]]></system-out>
+    <system-err><![CDATA[Aug 10, 2025 5:32:43 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 138
+Aug 10, 2025 5:32:43 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 138.0.7204.185. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="User Specific Behavior - Standard user complete shopping flow" classname="User Specific Behavior" time="9.679">
+    <system-out><![CDATA[
+Scenario: Standard user complete shopping flow                           &amp#27;[90m# src/test/resources/features/user_specific_behavior.feature:19&amp#27;[0m
+17:32:58.546 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+17:32:58.546 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+17:33:03.967 [main] INFO  c.w.s.AuthenticationSteps - Navigated to login page
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the login page&amp#27;[0m                                           &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_am_on_the_login_page()&amp#27;[0m
+17:33:04.049 [main] INFO  com.waracle.pages.LoginPage - Entered username: standard_user
+17:33:04.087 [main] INFO  com.waracle.pages.LoginPage - Entered password
+17:33:04.131 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+17:33:04.133 [main] INFO  com.waracle.pages.LoginPage - Login successful for user: standard_user
+17:33:04.133 [main] INFO  c.w.s.AuthenticationSteps - Attempted login with username: standard_user
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI login with username &amp#27;[0m&amp#27;[32m&amp#27;[1m"standard_user"&amp#27;[0m&amp#27;[32m and password &amp#27;[0m&amp#27;[32m&amp#27;[1m"secret_sauce"&amp#27;[0m &amp#27;[90m# com.waracle.stepdefinitions.AuthenticationSteps.i_login_with_username_and_password(java.lang.String,java.lang.String)&amp#27;[0m
+17:33:04.174 [main] INFO  com.waracle.pages.ProductsPage - Added product to cart: Sauce Labs Backpack
+17:33:04.174 [main] INFO  c.w.s.ShoppingCartSteps - Added product to cart: Sauce Labs Backpack
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI add &amp#27;[0m&amp#27;[32m&amp#27;[1m"Sauce Labs Backpack"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m                            &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.i_add_to_the_cart(java.lang.String)&amp#27;[0m
+17:33:04.188 [main] INFO  com.waracle.pages.ProductsPage - Current URL before cart navigation: https://qa-challenge.codesubmit.io/inventory.html
+17:33:07.228 [main] INFO  com.waracle.pages.ProductsPage - URL after cart navigation: https://qa-challenge.codesubmit.io/cart.html
+17:33:07.228 [main] INFO  com.waracle.pages.ProductsPage - Successfully navigated to cart page
+17:33:07.229 [main] INFO  c.w.s.ShoppingCartSteps - Navigated to cart page
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI go to the cart page&amp#27;[0m                                              &amp#27;[90m# com.waracle.stepdefinitions.ShoppingCartSteps.i_go_to_the_cart_page()&amp#27;[0m
+17:33:07.311 [main] INFO  com.waracle.pages.CartPage - Proceeded to checkout
+17:33:07.311 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Proceeded to checkout
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI proceed to checkout&amp#27;[0m                                              &amp#27;[90m# com.waracle.stepdefinitions.CheckoutSteps.i_proceed_to_checkout()&amp#27;[0m
+17:33:07.414 [main] INFO  com.waracle.pages.CheckoutPage - Filled checkout information: John Doe 12345
+17:33:07.414 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Filled checkout information: John Doe 12345
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI fill in checkout information with &amp#27;[0m&amp#27;[32m&amp#27;[1m"John"&amp#27;[0m&amp#27;[32m, &amp#27;[0m&amp#27;[32m&amp#27;[1m"Doe"&amp#27;[0m&amp#27;[32m, and &amp#27;[0m&amp#27;[32m&amp#27;[1m"12345"&amp#27;[0m     &amp#27;[90m# com.waracle.stepdefinitions.CheckoutSteps.i_fill_in_checkout_information_with_and(java.lang.String,java.lang.String,java.lang.String)&amp#27;[0m
+17:33:07.451 [main] INFO  com.waracle.pages.CheckoutPage - Clicked continue button
+17:33:07.451 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Continued to checkout overview
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI continue to overview&amp#27;[0m                                             &amp#27;[90m# com.waracle.stepdefinitions.CheckoutSteps.i_continue_to_overview()&amp#27;[0m
+17:33:07.489 [main] INFO  com.waracle.pages.CheckoutPage - Clicked finish button
+17:33:07.489 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Finished checkout
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI finish the checkout&amp#27;[0m                                              &amp#27;[90m# com.waracle.stepdefinitions.CheckoutSteps.i_finish_the_checkout()&amp#27;[0m
+17:33:07.509 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Verified on checkout complete page
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mI should see the checkout complete page&amp#27;[0m                           &amp#27;[90m# com.waracle.stepdefinitions.CheckoutSteps.i_should_see_the_checkout_complete_page()&amp#27;[0m
+17:33:07.540 [main] INFO  c.waracle.pages.CheckoutCompletePage - Navigated back to products page
+17:33:07.558 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Successfully returned to products page
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI can return to products page&amp#27;[0m                                      &amp#27;[90m# com.waracle.stepdefinitions.CheckoutSteps.i_can_return_to_products_page()&amp#27;[0m
+17:33:07.558 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Standard user complete shopping flow
+17:33:07.645 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+17:33:07.645 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+]]></system-out>
+    <system-err><![CDATA[Aug 10, 2025 5:32:58 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 138
+Aug 10, 2025 5:32:58 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 138.0.7204.185. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+</testsuite>

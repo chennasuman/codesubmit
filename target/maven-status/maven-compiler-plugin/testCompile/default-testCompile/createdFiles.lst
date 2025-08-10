@@ -1,0 +1,6 @@
+com/waracle/runners/TestRunner.class
+com/waracle/stepdefinitions/ShoppingCartSteps.class
+com/waracle/stepdefinitions/CheckoutSteps.class
+com/waracle/hooks/TestHooks.class
+com/waracle/stepdefinitions/AuthenticationSteps.class
+com/waracle/stepdefinitions/UserSpecificSteps.class

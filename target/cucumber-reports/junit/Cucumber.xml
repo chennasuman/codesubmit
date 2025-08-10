@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="206.154" tests="19" skipped="0" failures="0" errors="0">
+<testcase classname="User Authentication" name="Successful login with standard user" time="7.037">
+<system-out><![CDATA[
+Given I am on the login page................................................passed
+When I login with username "standard_user" and password "secret_sauce"......passed
+Then I should be redirected to the products page............................passed
+And I should see the products page title "Products".........................passed
+]]></system-out>
+</testcase>
+<testcase classname="User Authentication" name="Login failure with locked out user" time="6.426">
+<system-out><![CDATA[
+Given I am on the login page................................................passed
+When I login with username "locked_out_user" and password "secret_sauce"....passed
+Then I should see an error message..........................................passed
+And I should remain on the login page.......................................passed
+And the error message should contain "Sorry, this user has been locked out".passed
+]]></system-out>
+</testcase>
+<testcase classname="User Authentication" name="Login with invalid credentials" time="6.385">
+<system-out><![CDATA[
+Given I am on the login page................................................passed
+When I login with username "invalid_user" and password "wrong_password".....passed
+Then I should see an error message..........................................passed
+And I should remain on the login page.......................................passed
+]]></system-out>
+</testcase>
+<testcase classname="User Authentication" name="Login with empty credentials" time="6.263">
+<system-out><![CDATA[
+Given I am on the login page................................................passed
+When I click the login button without entering credentials..................passed
+Then I should see an error message..........................................passed
+And the error message should contain "Username is required".................passed
+]]></system-out>
+</testcase>
+<testcase classname="User Authentication" name="Successful logout" time="8.011">
+<system-out><![CDATA[
+Given I am on the login page................................................passed
+Given I am logged in as "standard_user".....................................passed
+When I logout from the application..........................................passed
+Then I should be redirected to the login page...............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Checkout Process" name="Complete checkout with valid information" time="12.745">
+<system-out><![CDATA[
+Given I am logged in as "standard_user".....................................passed
+And I have added "Sauce Labs Backpack" to the cart..........................passed
+Given I am on the cart page.................................................passed
+When I proceed to checkout..................................................passed
+And I fill in checkout information with "John", "Doe", and "12345"..........passed
+And I continue to overview..................................................passed
+And I finish the checkout...................................................passed
+Then I should see the checkout complete page................................passed
+And I should see the order confirmation message.............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Checkout Process" name="Checkout with missing first name" time="12.726">
+<system-out><![CDATA[
+Given I am logged in as "standard_user".....................................passed
+And I have added "Sauce Labs Backpack" to the cart..........................passed
+Given I am on the cart page.................................................passed
+When I proceed to checkout..................................................passed
+And I fill in checkout information with "", "Doe", and "12345"..............passed
+And I continue to overview..................................................passed
+Then I should see an error message..........................................passed
+And the error message should contain "First Name is required"...............passed
+]]></system-out>
+</testcase>
+<testcase classname="Checkout Process" name="Checkout with missing last name" time="12.681">
+<system-out><![CDATA[
+Given I am logged in as "standard_user".....................................passed
+And I have added "Sauce Labs Backpack" to the cart..........................passed
+Given I am on the cart page.................................................passed
+When I proceed to checkout..................................................passed
+And I fill in checkout information with "John", "", and "12345".............passed
+And I continue to overview..................................................passed
+Then I should see an error message..........................................passed
+And the error message should contain "Last Name is required"................passed
+]]></system-out>
+</testcase>
+<testcase classname="Checkout Process" name="Checkout with missing postal code" time="12.672">
+<system-out><![CDATA[
+Given I am logged in as "standard_user".....................................passed
+And I have added "Sauce Labs Backpack" to the cart..........................passed
+Given I am on the cart page.................................................passed
+When I proceed to checkout..................................................passed
+And I fill in checkout information with "John", "Doe", and ""...............passed
+And I continue to overview..................................................passed
+Then I should see an error message..........................................passed
+And the error message should contain "Postal Code is required"..............passed
+]]></system-out>
+</testcase>
+<testcase classname="Checkout Process" name="Cancel checkout and return to cart" time="14.104">
+<system-out><![CDATA[
+Given I am logged in as "standard_user".....................................passed
+And I have added "Sauce Labs Backpack" to the cart..........................passed
+Given I am on the cart page.................................................passed
+When I proceed to checkout..................................................passed
+And I cancel the checkout...................................................passed
+Then I should be redirected to the cart page................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Checkout Process" name="Verify order summary" time="12.721">
+<system-out><![CDATA[
+Given I am logged in as "standard_user".....................................passed
+And I have added "Sauce Labs Backpack" to the cart..........................passed
+Given I am on the cart page.................................................passed
+When I proceed to checkout..................................................passed
+And I fill in checkout information with "John", "Doe", and "12345"..........passed
+And I continue to overview..................................................passed
+Then I should see the checkout overview page................................passed
+And I should see the items in my order......................................passed
+And I should see the total price including tax..............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Shopping Cart Functionality" name="Add single item to cart" time="11.53">
+<system-out><![CDATA[
+Given I am logged in as "standard_user".....................................passed
+And I am on the products page...............................................passed
+When I add "Sauce Labs Backpack" to the cart................................passed
+Then the cart should show 1 item............................................passed
+And the cart should contain "Sauce Labs Backpack"...........................passed
+]]></system-out>
+</testcase>
+<testcase classname="Shopping Cart Functionality" name="Add multiple items to cart" time="8.447">
+<system-out><![CDATA[
+Given I am logged in as "standard_user".....................................passed
+And I am on the products page...............................................passed
+When I add "Sauce Labs Backpack" to the cart................................passed
+And I add "Sauce Labs Bike Light" to the cart...............................passed
+Then the cart should show 2 items...........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Shopping Cart Functionality" name="Remove item from cart" time="19.51">
+<system-out><![CDATA[
+Given I am logged in as "standard_user".....................................passed
+And I am on the products page...............................................passed
+Given I have added "Sauce Labs Backpack" to the cart........................passed
+When I go to the cart page..................................................passed
+And I remove "Sauce Labs Backpack" from the cart............................passed
+Then the cart should be empty...............................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Shopping Cart Functionality" name="View cart contents" time="10.895">
+<system-out><![CDATA[
+Given I am logged in as "standard_user".....................................passed
+And I am on the products page...............................................passed
+Given I have added "Sauce Labs Backpack" to the cart........................passed
+When I go to the cart page..................................................passed
+Then I should see the cart page.............................................passed
+And I should see "Sauce Labs Backpack" in the cart..........................passed
+And I should see the correct price for the item.............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Shopping Cart Functionality" name="Continue shopping from cart" time="12.541">
+<system-out><![CDATA[
+Given I am logged in as "standard_user".....................................passed
+And I am on the products page...............................................passed
+Given I have added "Sauce Labs Backpack" to the cart........................passed
+And I am on the cart page...................................................passed
+When I click continue shopping..............................................passed
+Then I should be redirected to the products page............................passed
+]]></system-out>
+</testcase>
+<testcase classname="User Specific Behavior" name="Problem user with image loading issues" time="6.273">
+<system-out><![CDATA[
+Given I am on the login page................................................passed
+When I login with username "problem_user" and password "secret_sauce".......passed
+Then I should be redirected to the products page............................passed
+But the product images should not load properly.............................passed
+]]></system-out>
+</testcase>
+<testcase classname="User Specific Behavior" name="Performance glitch user with slow loading" time="15.398">
+<system-out><![CDATA[
+Given I am on the login page................................................passed
+When I login with username "performance_glitch_user" and password "secret_sauce".passed
+Then I should be redirected to the products page............................passed
+And the page should load within acceptable time limits......................passed
+And all functionality should work as expected...............................passed
+]]></system-out>
+</testcase>
+<testcase classname="User Specific Behavior" name="Standard user complete shopping flow" time="9.677">
+<system-out><![CDATA[
+Given I am on the login page................................................passed
+When I login with username "standard_user" and password "secret_sauce"......passed
+And I add "Sauce Labs Backpack" to the cart.................................passed
+And I go to the cart page...................................................passed
+And I proceed to checkout...................................................passed
+And I fill in checkout information with "John", "Doe", and "12345"..........passed
+And I continue to overview..................................................passed
+And I finish the checkout...................................................passed
+Then I should see the checkout complete page................................passed
+And I can return to products page...........................................passed
+]]></system-out>
+</testcase>
+</testsuite>

@@ -1,0 +1,386 @@
+2025-08-10 17:29:42.778 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+2025-08-10 17:29:42.781 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+2025-08-10 17:29:48.290 [main] INFO  c.w.s.AuthenticationSteps - Navigated to login page
+2025-08-10 17:29:48.389 [main] INFO  com.waracle.pages.LoginPage - Entered username: standard_user
+2025-08-10 17:29:48.428 [main] INFO  com.waracle.pages.LoginPage - Entered password
+2025-08-10 17:29:48.474 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+2025-08-10 17:29:48.477 [main] INFO  com.waracle.pages.LoginPage - Login successful for user: standard_user
+2025-08-10 17:29:48.480 [main] INFO  c.w.s.AuthenticationSteps - Attempted login with username: standard_user
+2025-08-10 17:29:48.504 [main] INFO  c.w.s.AuthenticationSteps - Successfully redirected to products page
+2025-08-10 17:29:48.509 [main] INFO  c.w.s.AuthenticationSteps - Verified products page title contains: Swag Labs
+2025-08-10 17:29:48.509 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Successful login with standard user
+2025-08-10 17:29:48.595 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+2025-08-10 17:29:48.596 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+2025-08-10 17:29:49.202 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+2025-08-10 17:29:49.202 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+2025-08-10 17:29:54.732 [main] INFO  c.w.s.AuthenticationSteps - Navigated to login page
+2025-08-10 17:29:54.817 [main] INFO  com.waracle.pages.LoginPage - Entered username: locked_out_user
+2025-08-10 17:29:54.858 [main] INFO  com.waracle.pages.LoginPage - Entered password
+2025-08-10 17:29:54.898 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+2025-08-10 17:29:54.899 [main] WARN  com.waracle.pages.LoginPage - Login failed for user: locked_out_user
+2025-08-10 17:29:54.900 [main] INFO  c.w.s.AuthenticationSteps - Attempted login with username: locked_out_user
+2025-08-10 17:29:54.908 [main] INFO  c.w.s.AuthenticationSteps - Error message is displayed
+2025-08-10 17:29:54.921 [main] INFO  c.w.s.AuthenticationSteps - Remained on login page
+2025-08-10 17:29:54.942 [main] INFO  com.waracle.pages.LoginPage - Error message displayed: Epic sadface: Sorry, this user has been locked out.
+2025-08-10 17:29:54.942 [main] INFO  c.w.s.AuthenticationSteps - Verified error message contains: Sorry, this user has been locked out
+2025-08-10 17:29:54.942 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Login failure with locked out user
+2025-08-10 17:29:55.026 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+2025-08-10 17:29:55.026 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+2025-08-10 17:29:55.629 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+2025-08-10 17:29:55.630 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+2025-08-10 17:30:01.141 [main] INFO  c.w.s.AuthenticationSteps - Navigated to login page
+2025-08-10 17:30:01.231 [main] INFO  com.waracle.pages.LoginPage - Entered username: invalid_user
+2025-08-10 17:30:01.272 [main] INFO  com.waracle.pages.LoginPage - Entered password
+2025-08-10 17:30:01.311 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+2025-08-10 17:30:01.313 [main] WARN  com.waracle.pages.LoginPage - Login failed for user: invalid_user
+2025-08-10 17:30:01.313 [main] INFO  c.w.s.AuthenticationSteps - Attempted login with username: invalid_user
+2025-08-10 17:30:01.320 [main] INFO  c.w.s.AuthenticationSteps - Error message is displayed
+2025-08-10 17:30:01.331 [main] INFO  c.w.s.AuthenticationSteps - Remained on login page
+2025-08-10 17:30:01.331 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Login with invalid credentials
+2025-08-10 17:30:01.414 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+2025-08-10 17:30:01.414 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+2025-08-10 17:30:02.047 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+2025-08-10 17:30:02.047 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+2025-08-10 17:30:07.530 [main] INFO  c.w.s.AuthenticationSteps - Navigated to login page
+2025-08-10 17:30:07.567 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+2025-08-10 17:30:07.568 [main] INFO  c.w.s.AuthenticationSteps - Clicked login button without credentials
+2025-08-10 17:30:07.575 [main] INFO  c.w.s.AuthenticationSteps - Error message is displayed
+2025-08-10 17:30:07.595 [main] INFO  com.waracle.pages.LoginPage - Error message displayed: Epic sadface: Username is required
+2025-08-10 17:30:07.595 [main] INFO  c.w.s.AuthenticationSteps - Verified error message contains: Username is required
+2025-08-10 17:30:07.595 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Login with empty credentials
+2025-08-10 17:30:07.680 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+2025-08-10 17:30:07.680 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+2025-08-10 17:30:08.250 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+2025-08-10 17:30:08.250 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+2025-08-10 17:30:13.703 [main] INFO  c.w.s.AuthenticationSteps - Navigated to login page
+2025-08-10 17:30:13.810 [main] INFO  com.waracle.pages.LoginPage - Entered username: standard_user
+2025-08-10 17:30:13.848 [main] INFO  com.waracle.pages.LoginPage - Entered password
+2025-08-10 17:30:13.891 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+2025-08-10 17:30:13.893 [main] INFO  com.waracle.pages.LoginPage - Login successful for user: standard_user
+2025-08-10 17:30:13.916 [main] INFO  c.w.s.AuthenticationSteps - Successfully logged in as: standard_user
+2025-08-10 17:30:14.546 [main] INFO  com.waracle.pages.ProductsPage - User logged out
+2025-08-10 17:30:14.546 [main] INFO  c.w.s.AuthenticationSteps - Logged out from application
+2025-08-10 17:30:15.601 [main] INFO  c.w.s.AuthenticationSteps - Successfully redirected to login page
+2025-08-10 17:30:15.602 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Successful logout
+2025-08-10 17:30:15.694 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+2025-08-10 17:30:15.694 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+2025-08-10 17:30:16.318 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+2025-08-10 17:30:16.318 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+2025-08-10 17:30:21.827 [main] INFO  com.waracle.pages.LoginPage - Entered username: standard_user
+2025-08-10 17:30:21.865 [main] INFO  com.waracle.pages.LoginPage - Entered password
+2025-08-10 17:30:21.907 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+2025-08-10 17:30:21.909 [main] INFO  com.waracle.pages.LoginPage - Login successful for user: standard_user
+2025-08-10 17:30:21.930 [main] INFO  c.w.s.AuthenticationSteps - Successfully logged in as: standard_user
+2025-08-10 17:30:21.974 [main] INFO  com.waracle.pages.ProductsPage - Added product to cart: Sauce Labs Backpack
+2025-08-10 17:30:21.974 [main] INFO  c.w.s.ShoppingCartSteps - Added product to cart: Sauce Labs Backpack
+2025-08-10 17:30:21.989 [main] INFO  com.waracle.pages.ProductsPage - Current URL before cart navigation: https://qa-challenge.codesubmit.io/inventory.html
+2025-08-10 17:30:25.037 [main] INFO  com.waracle.pages.ProductsPage - URL after cart navigation: https://qa-challenge.codesubmit.io/cart.html
+2025-08-10 17:30:25.038 [main] INFO  com.waracle.pages.ProductsPage - Successfully navigated to cart page
+2025-08-10 17:30:28.059 [main] INFO  com.waracle.pages.CartPage - Current URL: https://qa-challenge.codesubmit.io/cart.html
+2025-08-10 17:30:28.060 [main] INFO  com.waracle.pages.CartPage - Cart page detected via URL
+2025-08-10 17:30:28.060 [main] INFO  c.w.s.ShoppingCartSteps - Verified on cart page
+2025-08-10 17:30:28.130 [main] INFO  com.waracle.pages.CartPage - Proceeded to checkout
+2025-08-10 17:30:28.131 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Proceeded to checkout
+2025-08-10 17:30:28.233 [main] INFO  com.waracle.pages.CheckoutPage - Filled checkout information: John Doe 12345
+2025-08-10 17:30:28.233 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Filled checkout information: John Doe 12345
+2025-08-10 17:30:28.276 [main] INFO  com.waracle.pages.CheckoutPage - Clicked continue button
+2025-08-10 17:30:28.276 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Continued to checkout overview
+2025-08-10 17:30:28.311 [main] INFO  com.waracle.pages.CheckoutPage - Clicked finish button
+2025-08-10 17:30:28.311 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Finished checkout
+2025-08-10 17:30:28.330 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Verified on checkout complete page
+2025-08-10 17:30:28.352 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Verified order confirmation message
+2025-08-10 17:30:28.352 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Complete checkout with valid information
+2025-08-10 17:30:28.443 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+2025-08-10 17:30:28.443 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+2025-08-10 17:30:29.030 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+2025-08-10 17:30:29.030 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+2025-08-10 17:30:34.616 [main] INFO  com.waracle.pages.LoginPage - Entered username: standard_user
+2025-08-10 17:30:34.654 [main] INFO  com.waracle.pages.LoginPage - Entered password
+2025-08-10 17:30:34.693 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+2025-08-10 17:30:34.694 [main] INFO  com.waracle.pages.LoginPage - Login successful for user: standard_user
+2025-08-10 17:30:34.717 [main] INFO  c.w.s.AuthenticationSteps - Successfully logged in as: standard_user
+2025-08-10 17:30:34.758 [main] INFO  com.waracle.pages.ProductsPage - Added product to cart: Sauce Labs Backpack
+2025-08-10 17:30:34.758 [main] INFO  c.w.s.ShoppingCartSteps - Added product to cart: Sauce Labs Backpack
+2025-08-10 17:30:34.774 [main] INFO  com.waracle.pages.ProductsPage - Current URL before cart navigation: https://qa-challenge.codesubmit.io/inventory.html
+2025-08-10 17:30:37.819 [main] INFO  com.waracle.pages.ProductsPage - URL after cart navigation: https://qa-challenge.codesubmit.io/cart.html
+2025-08-10 17:30:37.820 [main] INFO  com.waracle.pages.ProductsPage - Successfully navigated to cart page
+2025-08-10 17:30:40.840 [main] INFO  com.waracle.pages.CartPage - Current URL: https://qa-challenge.codesubmit.io/cart.html
+2025-08-10 17:30:40.841 [main] INFO  com.waracle.pages.CartPage - Cart page detected via URL
+2025-08-10 17:30:40.841 [main] INFO  c.w.s.ShoppingCartSteps - Verified on cart page
+2025-08-10 17:30:40.920 [main] INFO  com.waracle.pages.CartPage - Proceeded to checkout
+2025-08-10 17:30:40.920 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Proceeded to checkout
+2025-08-10 17:30:41.016 [main] INFO  com.waracle.pages.CheckoutPage - Filled checkout information:  Doe 12345
+2025-08-10 17:30:41.016 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Filled checkout information:  Doe 12345
+2025-08-10 17:30:41.056 [main] INFO  com.waracle.pages.CheckoutPage - Clicked continue button
+2025-08-10 17:30:41.056 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Continued to checkout overview
+2025-08-10 17:30:41.067 [main] INFO  c.w.s.AuthenticationSteps - Error message is displayed
+2025-08-10 17:30:41.083 [main] INFO  com.waracle.pages.LoginPage - Error message displayed: Error: First Name is required
+2025-08-10 17:30:41.083 [main] INFO  c.w.s.AuthenticationSteps - Verified error message contains: First Name is required
+2025-08-10 17:30:41.083 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Checkout with missing first name
+2025-08-10 17:30:41.171 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+2025-08-10 17:30:41.171 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+2025-08-10 17:30:41.770 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+2025-08-10 17:30:41.770 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+2025-08-10 17:30:47.290 [main] INFO  com.waracle.pages.LoginPage - Entered username: standard_user
+2025-08-10 17:30:47.329 [main] INFO  com.waracle.pages.LoginPage - Entered password
+2025-08-10 17:30:47.371 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+2025-08-10 17:30:47.373 [main] INFO  com.waracle.pages.LoginPage - Login successful for user: standard_user
+2025-08-10 17:30:47.408 [main] INFO  c.w.s.AuthenticationSteps - Successfully logged in as: standard_user
+2025-08-10 17:30:47.447 [main] INFO  com.waracle.pages.ProductsPage - Added product to cart: Sauce Labs Backpack
+2025-08-10 17:30:47.447 [main] INFO  c.w.s.ShoppingCartSteps - Added product to cart: Sauce Labs Backpack
+2025-08-10 17:30:47.460 [main] INFO  com.waracle.pages.ProductsPage - Current URL before cart navigation: https://qa-challenge.codesubmit.io/inventory.html
+2025-08-10 17:30:50.505 [main] INFO  com.waracle.pages.ProductsPage - URL after cart navigation: https://qa-challenge.codesubmit.io/cart.html
+2025-08-10 17:30:50.505 [main] INFO  com.waracle.pages.ProductsPage - Successfully navigated to cart page
+2025-08-10 17:30:53.525 [main] INFO  com.waracle.pages.CartPage - Current URL: https://qa-challenge.codesubmit.io/cart.html
+2025-08-10 17:30:53.526 [main] INFO  com.waracle.pages.CartPage - Cart page detected via URL
+2025-08-10 17:30:53.526 [main] INFO  c.w.s.ShoppingCartSteps - Verified on cart page
+2025-08-10 17:30:53.607 [main] INFO  com.waracle.pages.CartPage - Proceeded to checkout
+2025-08-10 17:30:53.607 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Proceeded to checkout
+2025-08-10 17:30:53.707 [main] INFO  com.waracle.pages.CheckoutPage - Filled checkout information: John  12345
+2025-08-10 17:30:53.707 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Filled checkout information: John  12345
+2025-08-10 17:30:53.747 [main] INFO  com.waracle.pages.CheckoutPage - Clicked continue button
+2025-08-10 17:30:53.747 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Continued to checkout overview
+2025-08-10 17:30:53.754 [main] INFO  c.w.s.AuthenticationSteps - Error message is displayed
+2025-08-10 17:30:53.770 [main] INFO  com.waracle.pages.LoginPage - Error message displayed: Error: Last Name is required
+2025-08-10 17:30:53.770 [main] INFO  c.w.s.AuthenticationSteps - Verified error message contains: Last Name is required
+2025-08-10 17:30:53.771 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Checkout with missing last name
+2025-08-10 17:30:53.855 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+2025-08-10 17:30:53.855 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+2025-08-10 17:30:54.457 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+2025-08-10 17:30:54.457 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+2025-08-10 17:30:59.960 [main] INFO  com.waracle.pages.LoginPage - Entered username: standard_user
+2025-08-10 17:31:00.000 [main] INFO  com.waracle.pages.LoginPage - Entered password
+2025-08-10 17:31:00.042 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+2025-08-10 17:31:00.044 [main] INFO  com.waracle.pages.LoginPage - Login successful for user: standard_user
+2025-08-10 17:31:00.079 [main] INFO  c.w.s.AuthenticationSteps - Successfully logged in as: standard_user
+2025-08-10 17:31:00.116 [main] INFO  com.waracle.pages.ProductsPage - Added product to cart: Sauce Labs Backpack
+2025-08-10 17:31:00.117 [main] INFO  c.w.s.ShoppingCartSteps - Added product to cart: Sauce Labs Backpack
+2025-08-10 17:31:00.130 [main] INFO  com.waracle.pages.ProductsPage - Current URL before cart navigation: https://qa-challenge.codesubmit.io/inventory.html
+2025-08-10 17:31:03.180 [main] INFO  com.waracle.pages.ProductsPage - URL after cart navigation: https://qa-challenge.codesubmit.io/cart.html
+2025-08-10 17:31:03.181 [main] INFO  com.waracle.pages.ProductsPage - Successfully navigated to cart page
+2025-08-10 17:31:06.199 [main] INFO  com.waracle.pages.CartPage - Current URL: https://qa-challenge.codesubmit.io/cart.html
+2025-08-10 17:31:06.200 [main] INFO  com.waracle.pages.CartPage - Cart page detected via URL
+2025-08-10 17:31:06.201 [main] INFO  c.w.s.ShoppingCartSteps - Verified on cart page
+2025-08-10 17:31:06.268 [main] INFO  com.waracle.pages.CartPage - Proceeded to checkout
+2025-08-10 17:31:06.268 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Proceeded to checkout
+2025-08-10 17:31:06.378 [main] INFO  com.waracle.pages.CheckoutPage - Filled checkout information: John Doe 
+2025-08-10 17:31:06.378 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Filled checkout information: John Doe 
+2025-08-10 17:31:06.416 [main] INFO  com.waracle.pages.CheckoutPage - Clicked continue button
+2025-08-10 17:31:06.416 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Continued to checkout overview
+2025-08-10 17:31:06.424 [main] INFO  c.w.s.AuthenticationSteps - Error message is displayed
+2025-08-10 17:31:06.440 [main] INFO  com.waracle.pages.LoginPage - Error message displayed: Error: Postal Code is required
+2025-08-10 17:31:06.440 [main] INFO  c.w.s.AuthenticationSteps - Verified error message contains: Postal Code is required
+2025-08-10 17:31:06.440 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Checkout with missing postal code
+2025-08-10 17:31:06.530 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+2025-08-10 17:31:06.530 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+2025-08-10 17:31:07.110 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+2025-08-10 17:31:07.110 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+2025-08-10 17:31:12.672 [main] INFO  com.waracle.pages.LoginPage - Entered username: standard_user
+2025-08-10 17:31:12.711 [main] INFO  com.waracle.pages.LoginPage - Entered password
+2025-08-10 17:31:12.753 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+2025-08-10 17:31:12.755 [main] INFO  com.waracle.pages.LoginPage - Login successful for user: standard_user
+2025-08-10 17:31:12.786 [main] INFO  c.w.s.AuthenticationSteps - Successfully logged in as: standard_user
+2025-08-10 17:31:12.826 [main] INFO  com.waracle.pages.ProductsPage - Added product to cart: Sauce Labs Backpack
+2025-08-10 17:31:12.826 [main] INFO  c.w.s.ShoppingCartSteps - Added product to cart: Sauce Labs Backpack
+2025-08-10 17:31:12.838 [main] INFO  com.waracle.pages.ProductsPage - Current URL before cart navigation: https://qa-challenge.codesubmit.io/inventory.html
+2025-08-10 17:31:15.884 [main] INFO  com.waracle.pages.ProductsPage - URL after cart navigation: https://qa-challenge.codesubmit.io/cart.html
+2025-08-10 17:31:15.884 [main] INFO  com.waracle.pages.ProductsPage - Successfully navigated to cart page
+2025-08-10 17:31:18.906 [main] INFO  com.waracle.pages.CartPage - Current URL: https://qa-challenge.codesubmit.io/cart.html
+2025-08-10 17:31:18.907 [main] INFO  com.waracle.pages.CartPage - Cart page detected via URL
+2025-08-10 17:31:18.907 [main] INFO  c.w.s.ShoppingCartSteps - Verified on cart page
+2025-08-10 17:31:18.984 [main] INFO  com.waracle.pages.CartPage - Proceeded to checkout
+2025-08-10 17:31:18.985 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Proceeded to checkout
+2025-08-10 17:31:19.019 [main] INFO  com.waracle.pages.CheckoutPage - Clicked cancel button
+2025-08-10 17:31:19.019 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Cancelled checkout
+2025-08-10 17:31:20.537 [main] INFO  com.waracle.pages.CartPage - Current URL: https://qa-challenge.codesubmit.io/cart.html
+2025-08-10 17:31:20.537 [main] INFO  com.waracle.pages.CartPage - Cart page detected via URL
+2025-08-10 17:31:20.537 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Verified redirected to cart page
+2025-08-10 17:31:20.539 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Cancel checkout and return to cart
+2025-08-10 17:31:20.636 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+2025-08-10 17:31:20.636 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+2025-08-10 17:31:21.218 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+2025-08-10 17:31:21.218 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+2025-08-10 17:31:26.782 [main] INFO  com.waracle.pages.LoginPage - Entered username: standard_user
+2025-08-10 17:31:26.817 [main] INFO  com.waracle.pages.LoginPage - Entered password
+2025-08-10 17:31:26.867 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+2025-08-10 17:31:26.869 [main] INFO  com.waracle.pages.LoginPage - Login successful for user: standard_user
+2025-08-10 17:31:26.891 [main] INFO  c.w.s.AuthenticationSteps - Successfully logged in as: standard_user
+2025-08-10 17:31:26.928 [main] INFO  com.waracle.pages.ProductsPage - Added product to cart: Sauce Labs Backpack
+2025-08-10 17:31:26.928 [main] INFO  c.w.s.ShoppingCartSteps - Added product to cart: Sauce Labs Backpack
+2025-08-10 17:31:26.945 [main] INFO  com.waracle.pages.ProductsPage - Current URL before cart navigation: https://qa-challenge.codesubmit.io/inventory.html
+2025-08-10 17:31:29.989 [main] INFO  com.waracle.pages.ProductsPage - URL after cart navigation: https://qa-challenge.codesubmit.io/cart.html
+2025-08-10 17:31:29.989 [main] INFO  com.waracle.pages.ProductsPage - Successfully navigated to cart page
+2025-08-10 17:31:33.007 [main] INFO  com.waracle.pages.CartPage - Current URL: https://qa-challenge.codesubmit.io/cart.html
+2025-08-10 17:31:33.008 [main] INFO  com.waracle.pages.CartPage - Cart page detected via URL
+2025-08-10 17:31:33.008 [main] INFO  c.w.s.ShoppingCartSteps - Verified on cart page
+2025-08-10 17:31:33.076 [main] INFO  com.waracle.pages.CartPage - Proceeded to checkout
+2025-08-10 17:31:33.076 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Proceeded to checkout
+2025-08-10 17:31:33.192 [main] INFO  com.waracle.pages.CheckoutPage - Filled checkout information: John Doe 12345
+2025-08-10 17:31:33.192 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Filled checkout information: John Doe 12345
+2025-08-10 17:31:33.231 [main] INFO  com.waracle.pages.CheckoutPage - Clicked continue button
+2025-08-10 17:31:33.231 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Continued to checkout overview
+2025-08-10 17:31:33.253 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Verified on checkout overview page
+2025-08-10 17:31:33.263 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Verified items are displayed in order summary
+2025-08-10 17:31:33.274 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Verified total price with tax is displayed: Total: $32.39
+2025-08-10 17:31:33.274 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Verify order summary
+2025-08-10 17:31:33.359 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+2025-08-10 17:31:33.360 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+2025-08-10 17:31:33.982 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+2025-08-10 17:31:33.982 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+2025-08-10 17:31:39.473 [main] INFO  com.waracle.pages.LoginPage - Entered username: standard_user
+2025-08-10 17:31:39.511 [main] INFO  com.waracle.pages.LoginPage - Entered password
+2025-08-10 17:31:39.551 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+2025-08-10 17:31:39.564 [main] INFO  com.waracle.pages.LoginPage - Login successful for user: standard_user
+2025-08-10 17:31:39.585 [main] INFO  c.w.s.AuthenticationSteps - Successfully logged in as: standard_user
+2025-08-10 17:31:39.601 [main] INFO  c.w.s.ShoppingCartSteps - Verified on products page
+2025-08-10 17:31:39.639 [main] INFO  com.waracle.pages.ProductsPage - Added product to cart: Sauce Labs Backpack
+2025-08-10 17:31:39.639 [main] INFO  c.w.s.ShoppingCartSteps - Added product to cart: Sauce Labs Backpack
+2025-08-10 17:31:41.682 [main] INFO  com.waracle.pages.ProductsPage - Cart badge shows: 1
+2025-08-10 17:31:41.684 [main] INFO  c.w.s.ShoppingCartSteps - Verified cart shows 1 items
+2025-08-10 17:31:41.708 [main] INFO  com.waracle.pages.ProductsPage - Current URL before cart navigation: https://qa-challenge.codesubmit.io/inventory.html
+2025-08-10 17:31:44.769 [main] INFO  com.waracle.pages.ProductsPage - URL after cart navigation: https://qa-challenge.codesubmit.io/cart.html
+2025-08-10 17:31:44.769 [main] INFO  com.waracle.pages.ProductsPage - Successfully navigated to cart page
+2025-08-10 17:31:44.799 [main] INFO  c.w.s.ShoppingCartSteps - Verified cart contains: Sauce Labs Backpack
+2025-08-10 17:31:44.799 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Add single item to cart
+2025-08-10 17:31:44.892 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+2025-08-10 17:31:44.892 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+2025-08-10 17:31:45.506 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+2025-08-10 17:31:45.506 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+2025-08-10 17:31:50.993 [main] INFO  com.waracle.pages.LoginPage - Entered username: standard_user
+2025-08-10 17:31:51.033 [main] INFO  com.waracle.pages.LoginPage - Entered password
+2025-08-10 17:31:51.074 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+2025-08-10 17:31:51.075 [main] INFO  com.waracle.pages.LoginPage - Login successful for user: standard_user
+2025-08-10 17:31:51.111 [main] INFO  c.w.s.AuthenticationSteps - Successfully logged in as: standard_user
+2025-08-10 17:31:51.127 [main] INFO  c.w.s.ShoppingCartSteps - Verified on products page
+2025-08-10 17:31:51.164 [main] INFO  com.waracle.pages.ProductsPage - Added product to cart: Sauce Labs Backpack
+2025-08-10 17:31:51.164 [main] INFO  c.w.s.ShoppingCartSteps - Added product to cart: Sauce Labs Backpack
+2025-08-10 17:31:51.207 [main] INFO  com.waracle.pages.ProductsPage - Added product to cart: Sauce Labs Bike Light
+2025-08-10 17:31:51.207 [main] INFO  c.w.s.ShoppingCartSteps - Added product to cart: Sauce Labs Bike Light
+2025-08-10 17:31:53.249 [main] INFO  com.waracle.pages.ProductsPage - Cart badge shows: 2
+2025-08-10 17:31:53.250 [main] INFO  c.w.s.ShoppingCartSteps - Verified cart shows 2 items
+2025-08-10 17:31:53.250 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Add multiple items to cart
+2025-08-10 17:31:53.340 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+2025-08-10 17:31:53.341 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+2025-08-10 17:31:53.912 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+2025-08-10 17:31:53.912 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+2025-08-10 17:31:59.404 [main] INFO  com.waracle.pages.LoginPage - Entered username: standard_user
+2025-08-10 17:31:59.442 [main] INFO  com.waracle.pages.LoginPage - Entered password
+2025-08-10 17:31:59.491 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+2025-08-10 17:31:59.493 [main] INFO  com.waracle.pages.LoginPage - Login successful for user: standard_user
+2025-08-10 17:31:59.517 [main] INFO  c.w.s.AuthenticationSteps - Successfully logged in as: standard_user
+2025-08-10 17:31:59.532 [main] INFO  c.w.s.ShoppingCartSteps - Verified on products page
+2025-08-10 17:31:59.568 [main] INFO  com.waracle.pages.ProductsPage - Added product to cart: Sauce Labs Backpack
+2025-08-10 17:31:59.568 [main] INFO  c.w.s.ShoppingCartSteps - Added product to cart: Sauce Labs Backpack
+2025-08-10 17:31:59.582 [main] INFO  com.waracle.pages.ProductsPage - Current URL before cart navigation: https://qa-challenge.codesubmit.io/inventory.html
+2025-08-10 17:32:02.628 [main] INFO  com.waracle.pages.ProductsPage - URL after cart navigation: https://qa-challenge.codesubmit.io/cart.html
+2025-08-10 17:32:02.629 [main] INFO  com.waracle.pages.ProductsPage - Successfully navigated to cart page
+2025-08-10 17:32:02.630 [main] INFO  c.w.s.ShoppingCartSteps - Navigated to cart page
+2025-08-10 17:32:02.697 [main] INFO  com.waracle.pages.CartPage - Removed item from cart: Sauce Labs Backpack
+2025-08-10 17:32:02.697 [main] INFO  c.w.s.ShoppingCartSteps - Removed product from cart: Sauce Labs Backpack
+2025-08-10 17:32:12.759 [main] INFO  c.w.s.ShoppingCartSteps - Verified cart is empty
+2025-08-10 17:32:12.761 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Remove item from cart
+2025-08-10 17:32:12.852 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+2025-08-10 17:32:12.852 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+2025-08-10 17:32:13.411 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+2025-08-10 17:32:13.412 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+2025-08-10 17:32:18.918 [main] INFO  com.waracle.pages.LoginPage - Entered username: standard_user
+2025-08-10 17:32:18.955 [main] INFO  com.waracle.pages.LoginPage - Entered password
+2025-08-10 17:32:19.005 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+2025-08-10 17:32:19.010 [main] INFO  com.waracle.pages.LoginPage - Login successful for user: standard_user
+2025-08-10 17:32:19.031 [main] INFO  c.w.s.AuthenticationSteps - Successfully logged in as: standard_user
+2025-08-10 17:32:19.046 [main] INFO  c.w.s.ShoppingCartSteps - Verified on products page
+2025-08-10 17:32:19.083 [main] INFO  com.waracle.pages.ProductsPage - Added product to cart: Sauce Labs Backpack
+2025-08-10 17:32:19.083 [main] INFO  c.w.s.ShoppingCartSteps - Added product to cart: Sauce Labs Backpack
+2025-08-10 17:32:19.098 [main] INFO  com.waracle.pages.ProductsPage - Current URL before cart navigation: https://qa-challenge.codesubmit.io/inventory.html
+2025-08-10 17:32:22.142 [main] INFO  com.waracle.pages.ProductsPage - URL after cart navigation: https://qa-challenge.codesubmit.io/cart.html
+2025-08-10 17:32:22.142 [main] INFO  com.waracle.pages.ProductsPage - Successfully navigated to cart page
+2025-08-10 17:32:22.143 [main] INFO  c.w.s.ShoppingCartSteps - Navigated to cart page
+2025-08-10 17:32:23.650 [main] INFO  com.waracle.pages.CartPage - Current URL: https://qa-challenge.codesubmit.io/cart.html
+2025-08-10 17:32:23.650 [main] INFO  com.waracle.pages.CartPage - Cart page detected via URL
+2025-08-10 17:32:23.650 [main] INFO  c.w.s.ShoppingCartSteps - Verified on cart page
+2025-08-10 17:32:23.659 [main] INFO  c.w.s.ShoppingCartSteps - Verified product in cart: Sauce Labs Backpack
+2025-08-10 17:32:23.664 [main] INFO  c.w.s.ShoppingCartSteps - Verified item price is displayed
+2025-08-10 17:32:23.664 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: View cart contents
+2025-08-10 17:32:23.749 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+2025-08-10 17:32:23.749 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+2025-08-10 17:32:24.360 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+2025-08-10 17:32:24.360 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+2025-08-10 17:32:29.882 [main] INFO  com.waracle.pages.LoginPage - Entered username: standard_user
+2025-08-10 17:32:29.918 [main] INFO  com.waracle.pages.LoginPage - Entered password
+2025-08-10 17:32:29.959 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+2025-08-10 17:32:29.970 [main] INFO  com.waracle.pages.LoginPage - Login successful for user: standard_user
+2025-08-10 17:32:29.990 [main] INFO  c.w.s.AuthenticationSteps - Successfully logged in as: standard_user
+2025-08-10 17:32:30.006 [main] INFO  c.w.s.ShoppingCartSteps - Verified on products page
+2025-08-10 17:32:30.042 [main] INFO  com.waracle.pages.ProductsPage - Added product to cart: Sauce Labs Backpack
+2025-08-10 17:32:30.042 [main] INFO  c.w.s.ShoppingCartSteps - Added product to cart: Sauce Labs Backpack
+2025-08-10 17:32:30.055 [main] INFO  com.waracle.pages.ProductsPage - Current URL before cart navigation: https://qa-challenge.codesubmit.io/inventory.html
+2025-08-10 17:32:33.098 [main] INFO  com.waracle.pages.ProductsPage - URL after cart navigation: https://qa-challenge.codesubmit.io/cart.html
+2025-08-10 17:32:33.098 [main] INFO  com.waracle.pages.ProductsPage - Successfully navigated to cart page
+2025-08-10 17:32:36.110 [main] INFO  com.waracle.pages.CartPage - Current URL: https://qa-challenge.codesubmit.io/cart.html
+2025-08-10 17:32:36.110 [main] INFO  com.waracle.pages.CartPage - Cart page detected via URL
+2025-08-10 17:32:36.110 [main] INFO  c.w.s.ShoppingCartSteps - Verified on cart page
+2025-08-10 17:32:36.182 [main] INFO  com.waracle.pages.CartPage - Continued shopping
+2025-08-10 17:32:36.182 [main] INFO  c.w.s.ShoppingCartSteps - Clicked continue shopping
+2025-08-10 17:32:36.200 [main] INFO  c.w.s.AuthenticationSteps - Successfully redirected to products page
+2025-08-10 17:32:36.201 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Continue shopping from cart
+2025-08-10 17:32:36.292 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+2025-08-10 17:32:36.292 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+2025-08-10 17:32:36.866 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+2025-08-10 17:32:36.866 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+2025-08-10 17:32:42.284 [main] INFO  c.w.s.AuthenticationSteps - Navigated to login page
+2025-08-10 17:32:42.364 [main] INFO  com.waracle.pages.LoginPage - Entered username: problem_user
+2025-08-10 17:32:42.400 [main] INFO  com.waracle.pages.LoginPage - Entered password
+2025-08-10 17:32:42.441 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+2025-08-10 17:32:42.454 [main] INFO  com.waracle.pages.LoginPage - Login successful for user: problem_user
+2025-08-10 17:32:42.454 [main] INFO  c.w.s.AuthenticationSteps - Attempted login with username: problem_user
+2025-08-10 17:32:42.473 [main] INFO  c.w.s.AuthenticationSteps - Successfully redirected to products page
+2025-08-10 17:32:42.483 [main] WARN  com.waracle.pages.ProductsPage - Image not loaded properly: null
+2025-08-10 17:32:42.483 [main] INFO  c.w.s.UserSpecificSteps - Verified that images are not loading properly for problem user
+2025-08-10 17:32:42.483 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Problem user with image loading issues
+2025-08-10 17:32:42.567 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+2025-08-10 17:32:42.567 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+2025-08-10 17:32:43.157 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+2025-08-10 17:32:43.157 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+2025-08-10 17:32:48.598 [main] INFO  c.w.s.AuthenticationSteps - Navigated to login page
+2025-08-10 17:32:48.678 [main] INFO  com.waracle.pages.LoginPage - Entered username: performance_glitch_user
+2025-08-10 17:32:48.714 [main] INFO  com.waracle.pages.LoginPage - Entered password
+2025-08-10 17:32:53.758 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+2025-08-10 17:32:53.760 [main] INFO  com.waracle.pages.LoginPage - Login successful for user: performance_glitch_user
+2025-08-10 17:32:53.760 [main] INFO  c.w.s.AuthenticationSteps - Attempted login with username: performance_glitch_user
+2025-08-10 17:32:53.780 [main] INFO  c.w.s.AuthenticationSteps - Successfully redirected to products page
+2025-08-10 17:32:53.796 [main] INFO  c.w.s.UserSpecificSteps - Verified page loaded despite performance glitch
+2025-08-10 17:32:53.833 [main] INFO  com.waracle.pages.ProductsPage - Added first product to cart: Sauce Labs Backpack
+2025-08-10 17:32:57.875 [main] INFO  com.waracle.pages.ProductsPage - Cart badge shows: 1
+2025-08-10 17:32:57.875 [main] INFO  c.w.s.UserSpecificSteps - Cart count after adding item: 1
+2025-08-10 17:32:57.875 [main] INFO  c.w.s.UserSpecificSteps - Verified all functionality works for performance glitch user
+2025-08-10 17:32:57.876 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Performance glitch user with slow loading
+2025-08-10 17:32:57.967 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+2025-08-10 17:32:57.967 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
+2025-08-10 17:32:58.546 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver created for browser: CHROME
+2025-08-10 17:32:58.546 [main] INFO  com.waracle.hooks.TestHooks - WebDriver initialized for scenario
+2025-08-10 17:33:03.967 [main] INFO  c.w.s.AuthenticationSteps - Navigated to login page
+2025-08-10 17:33:04.049 [main] INFO  com.waracle.pages.LoginPage - Entered username: standard_user
+2025-08-10 17:33:04.087 [main] INFO  com.waracle.pages.LoginPage - Entered password
+2025-08-10 17:33:04.131 [main] INFO  com.waracle.pages.LoginPage - Clicked login button
+2025-08-10 17:33:04.133 [main] INFO  com.waracle.pages.LoginPage - Login successful for user: standard_user
+2025-08-10 17:33:04.133 [main] INFO  c.w.s.AuthenticationSteps - Attempted login with username: standard_user
+2025-08-10 17:33:04.174 [main] INFO  com.waracle.pages.ProductsPage - Added product to cart: Sauce Labs Backpack
+2025-08-10 17:33:04.174 [main] INFO  c.w.s.ShoppingCartSteps - Added product to cart: Sauce Labs Backpack
+2025-08-10 17:33:04.188 [main] INFO  com.waracle.pages.ProductsPage - Current URL before cart navigation: https://qa-challenge.codesubmit.io/inventory.html
+2025-08-10 17:33:07.228 [main] INFO  com.waracle.pages.ProductsPage - URL after cart navigation: https://qa-challenge.codesubmit.io/cart.html
+2025-08-10 17:33:07.228 [main] INFO  com.waracle.pages.ProductsPage - Successfully navigated to cart page
+2025-08-10 17:33:07.229 [main] INFO  c.w.s.ShoppingCartSteps - Navigated to cart page
+2025-08-10 17:33:07.311 [main] INFO  com.waracle.pages.CartPage - Proceeded to checkout
+2025-08-10 17:33:07.311 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Proceeded to checkout
+2025-08-10 17:33:07.414 [main] INFO  com.waracle.pages.CheckoutPage - Filled checkout information: John Doe 12345
+2025-08-10 17:33:07.414 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Filled checkout information: John Doe 12345
+2025-08-10 17:33:07.451 [main] INFO  com.waracle.pages.CheckoutPage - Clicked continue button
+2025-08-10 17:33:07.451 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Continued to checkout overview
+2025-08-10 17:33:07.489 [main] INFO  com.waracle.pages.CheckoutPage - Clicked finish button
+2025-08-10 17:33:07.489 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Finished checkout
+2025-08-10 17:33:07.509 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Verified on checkout complete page
+2025-08-10 17:33:07.540 [main] INFO  c.waracle.pages.CheckoutCompletePage - Navigated back to products page
+2025-08-10 17:33:07.558 [main] INFO  c.w.stepdefinitions.CheckoutSteps - Successfully returned to products page
+2025-08-10 17:33:07.558 [main] INFO  com.waracle.hooks.TestHooks - Test scenario passed: Standard user complete shopping flow
+2025-08-10 17:33:07.645 [main] INFO  com.waracle.config.WebDriverFactory - WebDriver instance closed
+2025-08-10 17:33:07.645 [main] INFO  com.waracle.hooks.TestHooks - WebDriver closed after scenario
